@@ -172,14 +172,22 @@
   /* ---------------- interactions ---------------- */
   function addTilt(card) {
     const cover = $(".card__cover", card);
-    card.addEventListener("pointermove", (e) => {
-      const r = cover.getBoundingClientRect();
-      const px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+    // геометрия берётся один раз при входе, обновление — не чаще кадра
+    let r = null, ex = 0, ey = 0, queued = false;
+    const apply = () => {
+      queued = false;
+      if (!r) return;
+      const px = (ex - r.left) / r.width, py = (ey - r.top) / r.height;
       cover.style.transform = `rotateY(${(px - .5) * 16}deg) rotateX(${(.5 - py) * 16}deg) translateZ(10px)`;
       cover.style.setProperty("--gx", `${px * 100}%`);
       cover.style.setProperty("--gy", `${py * 100}%`);
-    });
-    card.addEventListener("pointerleave", () => { cover.style.transform = ""; });
+    };
+    card.addEventListener("pointerenter", () => { r = cover.getBoundingClientRect(); cover.classList.add("is-tilting"); });
+    card.addEventListener("pointermove", (e) => {
+      ex = e.clientX; ey = e.clientY;
+      if (!queued) { queued = true; requestAnimationFrame(apply); }
+    }, { passive: true });
+    card.addEventListener("pointerleave", () => { r = null; cover.classList.remove("is-tilting"); cover.style.transform = ""; });
   }
 
   function initCursor() {
