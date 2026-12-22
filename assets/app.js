@@ -238,7 +238,7 @@
     }
     function build() {
       R = Math.max(w, h) * (w < 760 ? .62 : .46);
-      const n = Math.round(Math.min(7000, Math.max(1800, w * h / 200)));
+      const n = Math.round(Math.min(3200, Math.max(1400, w * h / 450)));
       buckets = Array.from({ length: BUCKETS }, (_, i) => {
         const k = i / (BUCKETS - 1);                       // 0 = ядро (золото) … 1 = край (синий)
         const hue = 38 + k * 182, light = 82 - k * 10, sat = 70 - k * 15;
@@ -438,7 +438,7 @@
   if (animate) {
     gsap.registerPlugin(ScrollTrigger);
     if (window.Lenis) {
-      lenis = new Lenis({ lerp: .09, smoothWheel: true });
+      lenis = new Lenis({ lerp: .14, smoothWheel: true });
       lenis.on("scroll", ScrollTrigger.update);
       gsap.ticker.add((time) => lenis.raf(time * 1000));
       gsap.ticker.lagSmoothing(0);
