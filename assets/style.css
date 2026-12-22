@@ -348,6 +348,7 @@ html[dir="rtl"] .platforms__list a:hover .p-name { transform: translateX(-14px);
 .footer__row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
 .footer__row p { margin: 0; }
 .footer__row a:hover { color: var(--gold); }
+.footer__links { margin-top: 14px; }
 
 /* ---------- modal ---------- */
 .modal {

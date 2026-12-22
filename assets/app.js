@@ -157,6 +157,7 @@
     const acts = [];
     if (b.links.wordpress) acts.push(`<a class="btn btn--gold" href="${esc(b.links.wordpress)}" target="_blank" rel="noopener"><span>${esc(t("read"))}</span><i>→</i></a>`);
     if (b.file) acts.push(`<a class="btn btn--ghost" href="${esc(b.file)}" target="_blank" rel="noopener" download><span>${esc(t("download"))}</span></a>`);
+    if (b.url) acts.push(`<a class="btn btn--ghost" href="${esc(b.url)}"><span>${esc(t("page"))}</span></a>`);
     $(".modal__actions").innerHTML = acts.join("");
     $(".modal__also").innerHTML = PLATFORMS.filter((p) => p.key !== "wordpress" && b.links[p.key])
       .map((p) => `<a href="${esc(b.links[p.key])}" target="_blank" rel="noopener">${esc(p.name)} ↗</a>`).join("");

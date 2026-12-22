@@ -61,7 +61,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/wu2bv/",
     "dataverse": "https://doi.org/10.7910/DVN/RH7WY2",
     "dans": "https://doi.org/10.17026/SS/IDDCA7"
-   }
+   },
+   "url": "/en/historical-jesus/"
   },
   {
    "id": "krivitsky_religion-of-communism_en",
@@ -81,7 +82,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/u7pg9/",
     "dataverse": "https://doi.org/10.7910/DVN/MGXWY4",
     "dans": "https://doi.org/10.17026/SS/9FNGXD"
-   }
+   },
+   "url": "/en/religion-of-communism/"
   },
   {
    "id": "krivitsky_path-of-meditation_en",
@@ -101,7 +103,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/yq3gk/",
     "dataverse": "https://doi.org/10.7910/DVN/SGCTYW",
     "dans": "https://doi.org/10.17026/SS/XE2QTB"
-   }
+   },
+   "url": "/en/path-of-meditation/"
   },
   {
    "id": "krivitsky_modern-humanism_en",
@@ -121,7 +124,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/b9nq4/",
     "dataverse": "https://doi.org/10.7910/DVN/Q3YUMG",
     "dans": "https://doi.org/10.17026/SS/Y8ZT7G"
-   }
+   },
+   "url": "/en/modern-humanism/"
   },
   {
    "id": "krivitsky_creation-of-health_en",
@@ -141,7 +145,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/5y9uh/",
     "dataverse": "https://doi.org/10.7910/DVN/J715R3",
     "dans": "https://doi.org/10.17026/SS/UHKXLS"
-   }
+   },
+   "url": "/en/creation-of-health/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v01_en",
@@ -161,7 +166,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/en/universal-evolutionism/volume-1/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v10_en",
@@ -181,7 +187,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/en/universal-evolutionism/volume-10/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v02_en",
@@ -200,7 +207,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/en/universal-evolutionism/volume-2/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v03_en",
@@ -219,7 +227,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/en/universal-evolutionism/volume-3/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v04_en",
@@ -238,7 +247,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/en/universal-evolutionism/volume-4/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v05_en",
@@ -257,7 +267,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/en/universal-evolutionism/volume-5/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v06_en",
@@ -276,7 +287,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/en/universal-evolutionism/volume-6/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v07_en",
@@ -295,7 +307,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/en/universal-evolutionism/volume-7/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v08_en",
@@ -314,7 +327,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/en/universal-evolutionism/volume-8/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v09_en",
@@ -333,7 +347,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/en/universal-evolutionism/volume-9/"
   },
   {
    "id": "krivitsky_historical-jesus_de",
@@ -353,7 +368,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/wu2bv/",
     "dataverse": "https://doi.org/10.7910/DVN/RH7WY2",
     "dans": "https://doi.org/10.17026/SS/IDDCA7"
-   }
+   },
+   "url": "/de/historical-jesus/"
   },
   {
    "id": "krivitsky_religion-of-communism_de",
@@ -373,7 +389,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/u7pg9/",
     "dataverse": "https://doi.org/10.7910/DVN/MGXWY4",
     "dans": "https://doi.org/10.17026/SS/9FNGXD"
-   }
+   },
+   "url": "/de/religion-of-communism/"
   },
   {
    "id": "krivitsky_path-of-meditation_de",
@@ -393,7 +410,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/yq3gk/",
     "dataverse": "https://doi.org/10.7910/DVN/SGCTYW",
     "dans": "https://doi.org/10.17026/SS/XE2QTB"
-   }
+   },
+   "url": "/de/path-of-meditation/"
   },
   {
    "id": "krivitsky_modern-humanism_de",
@@ -413,7 +431,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/b9nq4/",
     "dataverse": "https://doi.org/10.7910/DVN/Q3YUMG",
     "dans": "https://doi.org/10.17026/SS/Y8ZT7G"
-   }
+   },
+   "url": "/de/modern-humanism/"
   },
   {
    "id": "krivitsky_creation-of-health_de",
@@ -433,7 +452,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/5y9uh/",
     "dataverse": "https://doi.org/10.7910/DVN/J715R3",
     "dans": "https://doi.org/10.17026/SS/UHKXLS"
-   }
+   },
+   "url": "/de/creation-of-health/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v01_de",
@@ -453,7 +473,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/de/universal-evolutionism/volume-1/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v10_de",
@@ -473,7 +494,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/de/universal-evolutionism/volume-10/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v02_de",
@@ -493,7 +515,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/de/universal-evolutionism/volume-2/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v03_de",
@@ -513,7 +536,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/de/universal-evolutionism/volume-3/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v04_de",
@@ -533,7 +557,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/de/universal-evolutionism/volume-4/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v05_de",
@@ -553,7 +578,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/de/universal-evolutionism/volume-5/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v06_de",
@@ -573,7 +599,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/de/universal-evolutionism/volume-6/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v07_de",
@@ -593,7 +620,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/de/universal-evolutionism/volume-7/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v08_de",
@@ -613,7 +641,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/de/universal-evolutionism/volume-8/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v09_de",
@@ -633,7 +662,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/de/universal-evolutionism/volume-9/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v10_he",
@@ -653,7 +683,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/he/universal-evolutionism/volume-10/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v01_he",
@@ -673,7 +704,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/he/universal-evolutionism/volume-1/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v02_he",
@@ -693,7 +725,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/he/universal-evolutionism/volume-2/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v03_he",
@@ -713,7 +746,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/he/universal-evolutionism/volume-3/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v04_he",
@@ -733,7 +767,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/he/universal-evolutionism/volume-4/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v05_he",
@@ -753,7 +788,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/he/universal-evolutionism/volume-5/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v06_he",
@@ -773,7 +809,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/he/universal-evolutionism/volume-6/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v07_he",
@@ -793,7 +830,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/he/universal-evolutionism/volume-7/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v08_he",
@@ -813,7 +851,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/he/universal-evolutionism/volume-8/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v09_he",
@@ -833,7 +872,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/he/universal-evolutionism/volume-9/"
   },
   {
    "id": "krivitsky_historical-jesus_it",
@@ -853,7 +893,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/wu2bv/",
     "dataverse": "https://doi.org/10.7910/DVN/RH7WY2",
     "dans": "https://doi.org/10.17026/SS/IDDCA7"
-   }
+   },
+   "url": "/it/historical-jesus/"
   },
   {
    "id": "krivitsky_religion-of-communism_it",
@@ -873,7 +914,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/u7pg9/",
     "dataverse": "https://doi.org/10.7910/DVN/MGXWY4",
     "dans": "https://doi.org/10.17026/SS/9FNGXD"
-   }
+   },
+   "url": "/it/religion-of-communism/"
   },
   {
    "id": "krivitsky_path-of-meditation_it",
@@ -893,7 +935,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/yq3gk/",
     "dataverse": "https://doi.org/10.7910/DVN/SGCTYW",
     "dans": "https://doi.org/10.17026/SS/XE2QTB"
-   }
+   },
+   "url": "/it/path-of-meditation/"
   },
   {
    "id": "krivitsky_modern-humanism_it",
@@ -913,7 +956,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/b9nq4/",
     "dataverse": "https://doi.org/10.7910/DVN/Q3YUMG",
     "dans": "https://doi.org/10.17026/SS/Y8ZT7G"
-   }
+   },
+   "url": "/it/modern-humanism/"
   },
   {
    "id": "krivitsky_creation-of-health_it",
@@ -933,7 +977,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/5y9uh/",
     "dataverse": "https://doi.org/10.7910/DVN/J715R3",
     "dans": "https://doi.org/10.17026/SS/UHKXLS"
-   }
+   },
+   "url": "/it/creation-of-health/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v01_it",
@@ -953,7 +998,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/it/universal-evolutionism/volume-1/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v10_it",
@@ -973,7 +1019,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/it/universal-evolutionism/volume-10/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v02_it",
@@ -993,7 +1040,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/it/universal-evolutionism/volume-2/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v03_it",
@@ -1013,7 +1061,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/it/universal-evolutionism/volume-3/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v04_it",
@@ -1033,7 +1082,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/it/universal-evolutionism/volume-4/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v05_it",
@@ -1053,7 +1103,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/it/universal-evolutionism/volume-5/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v06_it",
@@ -1073,7 +1124,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/it/universal-evolutionism/volume-6/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v07_it",
@@ -1093,7 +1145,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/it/universal-evolutionism/volume-7/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v08_it",
@@ -1113,7 +1166,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/it/universal-evolutionism/volume-8/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v09_it",
@@ -1133,7 +1187,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/it/universal-evolutionism/volume-9/"
   },
   {
    "id": "krivitsky_historical-jesus_es",
@@ -1153,7 +1208,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/wu2bv/",
     "dataverse": "https://doi.org/10.7910/DVN/RH7WY2",
     "dans": "https://doi.org/10.17026/SS/IDDCA7"
-   }
+   },
+   "url": "/es/historical-jesus/"
   },
   {
    "id": "krivitsky_religion-of-communism_es",
@@ -1173,7 +1229,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/u7pg9/",
     "dataverse": "https://doi.org/10.7910/DVN/MGXWY4",
     "dans": "https://doi.org/10.17026/SS/9FNGXD"
-   }
+   },
+   "url": "/es/religion-of-communism/"
   },
   {
    "id": "krivitsky_path-of-meditation_es",
@@ -1193,7 +1250,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/yq3gk/",
     "dataverse": "https://doi.org/10.7910/DVN/SGCTYW",
     "dans": "https://doi.org/10.17026/SS/XE2QTB"
-   }
+   },
+   "url": "/es/path-of-meditation/"
   },
   {
    "id": "krivitsky_modern-humanism_es",
@@ -1213,7 +1271,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/b9nq4/",
     "dataverse": "https://doi.org/10.7910/DVN/Q3YUMG",
     "dans": "https://doi.org/10.17026/SS/Y8ZT7G"
-   }
+   },
+   "url": "/es/modern-humanism/"
   },
   {
    "id": "krivitsky_creation-of-health_es",
@@ -1233,7 +1292,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/5y9uh/",
     "dataverse": "https://doi.org/10.7910/DVN/J715R3",
     "dans": "https://doi.org/10.17026/SS/UHKXLS"
-   }
+   },
+   "url": "/es/creation-of-health/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v01_es",
@@ -1253,7 +1313,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/es/universal-evolutionism/volume-1/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v10_es",
@@ -1273,7 +1334,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/es/universal-evolutionism/volume-10/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v02_es",
@@ -1293,7 +1355,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/es/universal-evolutionism/volume-2/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v03_es",
@@ -1313,7 +1376,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/es/universal-evolutionism/volume-3/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v04_es",
@@ -1333,7 +1397,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/es/universal-evolutionism/volume-4/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v05_es",
@@ -1353,7 +1418,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/es/universal-evolutionism/volume-5/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v06_es",
@@ -1373,7 +1439,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/es/universal-evolutionism/volume-6/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v07_es",
@@ -1393,7 +1460,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/es/universal-evolutionism/volume-7/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v08_es",
@@ -1413,7 +1481,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/es/universal-evolutionism/volume-8/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v09_es",
@@ -1433,7 +1502,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/es/universal-evolutionism/volume-9/"
   },
   {
    "id": "krivitsky_historical-jesus_fr",
@@ -1453,7 +1523,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/wu2bv/",
     "dataverse": "https://doi.org/10.7910/DVN/RH7WY2",
     "dans": "https://doi.org/10.17026/SS/IDDCA7"
-   }
+   },
+   "url": "/fr/historical-jesus/"
   },
   {
    "id": "krivitsky_religion-of-communism_fr",
@@ -1473,7 +1544,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/u7pg9/",
     "dataverse": "https://doi.org/10.7910/DVN/MGXWY4",
     "dans": "https://doi.org/10.17026/SS/9FNGXD"
-   }
+   },
+   "url": "/fr/religion-of-communism/"
   },
   {
    "id": "krivitsky_path-of-meditation_fr",
@@ -1493,7 +1565,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/yq3gk/",
     "dataverse": "https://doi.org/10.7910/DVN/SGCTYW",
     "dans": "https://doi.org/10.17026/SS/XE2QTB"
-   }
+   },
+   "url": "/fr/path-of-meditation/"
   },
   {
    "id": "krivitsky_modern-humanism_fr",
@@ -1513,7 +1586,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/b9nq4/",
     "dataverse": "https://doi.org/10.7910/DVN/Q3YUMG",
     "dans": "https://doi.org/10.17026/SS/Y8ZT7G"
-   }
+   },
+   "url": "/fr/modern-humanism/"
   },
   {
    "id": "krivitsky_creation-of-health_fr",
@@ -1533,7 +1607,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/5y9uh/",
     "dataverse": "https://doi.org/10.7910/DVN/J715R3",
     "dans": "https://doi.org/10.17026/SS/UHKXLS"
-   }
+   },
+   "url": "/fr/creation-of-health/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v01_fr",
@@ -1553,7 +1628,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/fr/universal-evolutionism/volume-1/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v10_fr",
@@ -1573,7 +1649,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/fr/universal-evolutionism/volume-10/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v02_fr",
@@ -1593,7 +1670,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/fr/universal-evolutionism/volume-2/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v03_fr",
@@ -1613,7 +1691,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/fr/universal-evolutionism/volume-3/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v04_fr",
@@ -1633,7 +1712,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/fr/universal-evolutionism/volume-4/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v05_fr",
@@ -1653,7 +1733,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/fr/universal-evolutionism/volume-5/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v06_fr",
@@ -1673,7 +1754,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/fr/universal-evolutionism/volume-6/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v07_fr",
@@ -1693,7 +1775,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/fr/universal-evolutionism/volume-7/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v08_fr",
@@ -1713,7 +1796,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/fr/universal-evolutionism/volume-8/"
   },
   {
    "id": "krivitsky_universal-evolutionism_v09_fr",
@@ -1733,7 +1817,8 @@ window.LIBRARY = {
     "osf": "https://osf.io/8awve/",
     "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
     "dans": "https://doi.org/10.17026/SS/25KRHX"
-   }
+   },
+   "url": "/fr/universal-evolutionism/volume-9/"
   },
   {
    "id": "krivitsky_history-of-ancient-philosophy_en",
@@ -1748,7 +1833,8 @@ window.LIBRARY = {
    "links": {
     "zenodo": "https://doi.org/10.5281/zenodo.25158824",
     "archive": "https://archive.org/details/krivitsky-history-of-ancient-philosophy-en"
-   }
+   },
+   "url": "/en/history-of-ancient-philosophy/"
   },
   {
    "id": "krivitsky_history-of-ancient-philosophy_de",
@@ -1763,7 +1849,8 @@ window.LIBRARY = {
    "links": {
     "zenodo": "https://doi.org/10.5281/zenodo.25158926",
     "archive": "https://archive.org/details/krivitsky-history-of-ancient-philosophy-de"
-   }
+   },
+   "url": "/de/history-of-ancient-philosophy/"
   },
   {
    "id": "krivitsky_history-of-ancient-philosophy_fr",
@@ -1778,7 +1865,8 @@ window.LIBRARY = {
    "links": {
     "zenodo": "https://doi.org/10.5281/zenodo.25159068",
     "archive": "https://archive.org/details/krivitsky-history-of-ancient-philosophy-fr"
-   }
+   },
+   "url": "/fr/history-of-ancient-philosophy/"
   },
   {
    "id": "krivitsky_history-of-ancient-philosophy_es",
@@ -1793,7 +1881,8 @@ window.LIBRARY = {
    "links": {
     "zenodo": "https://doi.org/10.5281/zenodo.25159179",
     "archive": "https://archive.org/details/krivitsky-history-of-ancient-philosophy-es"
-   }
+   },
+   "url": "/es/history-of-ancient-philosophy/"
   },
   {
    "id": "krivitsky_history-of-ancient-philosophy_it",
@@ -1808,7 +1897,8 @@ window.LIBRARY = {
    "links": {
     "zenodo": "https://doi.org/10.5281/zenodo.25159236",
     "archive": "https://archive.org/details/krivitsky-history-of-ancient-philosophy-it"
-   }
+   },
+   "url": "/it/history-of-ancient-philosophy/"
   },
   {
    "id": "krivitsky_history-of-ancient-philosophy_he",
@@ -1822,7 +1912,8 @@ window.LIBRARY = {
    "file": null,
    "links": {
     "zenodo": "https://doi.org/10.5281/zenodo.25159270"
-   }
+   },
+   "url": "/he/history-of-ancient-philosophy/"
   }
  ],
  "i18n": {
@@ -1859,7 +1950,8 @@ window.LIBRARY = {
    "also": "Also available on",
    "close": "Close",
    "footer": "All books are published under the Creative Commons Attribution 4.0 licence.",
-   "showcase": "Interactive version"
+   "showcase": "Interactive version",
+   "page": "Book page"
   },
   "de": {
    "nav_series": "Reihe",
@@ -1894,7 +1986,8 @@ window.LIBRARY = {
    "also": "Auch verfügbar auf",
    "close": "Schließen",
    "footer": "Alle Bücher erscheinen unter der Lizenz Creative Commons Namensnennung 4.0.",
-   "showcase": "Interaktive Version"
+   "showcase": "Interaktive Version",
+   "page": "Buchseite"
   },
   "fr": {
    "nav_series": "Série",
@@ -1929,7 +2022,8 @@ window.LIBRARY = {
    "also": "Également disponible sur",
    "close": "Fermer",
    "footer": "Tous les livres sont publiés sous licence Creative Commons Attribution 4.0.",
-   "showcase": "Version interactive"
+   "showcase": "Version interactive",
+   "page": "Page du livre"
   },
   "es": {
    "nav_series": "Serie",
@@ -1964,7 +2058,8 @@ window.LIBRARY = {
    "also": "También disponible en",
    "close": "Cerrar",
    "footer": "Todos los libros se publican bajo la licencia Creative Commons Atribución 4.0.",
-   "showcase": "Versión interactiva"
+   "showcase": "Versión interactiva",
+   "page": "Página del libro"
   },
   "it": {
    "nav_series": "Serie",
@@ -1999,7 +2094,8 @@ window.LIBRARY = {
    "also": "Disponibile anche su",
    "close": "Chiudi",
    "footer": "Tutti i libri sono pubblicati con licenza Creative Commons Attribuzione 4.0.",
-   "showcase": "Versione interattiva"
+   "showcase": "Versione interattiva",
+   "page": "Pagina del libro"
   },
   "he": {
    "nav_series": "הסדרה",
@@ -2034,7 +2130,8 @@ window.LIBRARY = {
    "also": "זמין גם ב־",
    "close": "סגירה",
    "footer": "כל הספרים מתפרסמים ברישיון Creative Commons ייחוס 4.0.",
-   "showcase": "גרסה אינטראקטיבית"
+   "showcase": "גרסה אינטראקטיבית",
+   "page": "עמוד הספר"
   }
  }
 };
