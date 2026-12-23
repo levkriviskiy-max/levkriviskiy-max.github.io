@@ -1914,6 +1914,96 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.25159270"
    },
    "url": "/he/history-of-ancient-philosophy/"
+  },
+  {
+   "id": "krivitsky_knowledge_and_reality_en",
+   "lang": "en",
+   "slug": "knowledge-and-reality",
+   "volume": null,
+   "title": "The Problem of the Relationship between Knowledge and Reality in Classical European Philosophy. From Dogmatism and Scepticism to Realism and Evolutionism",
+   "subtitle": null,
+   "description": "How can human knowledge grasp reality, and where are its limits? Lev Krivitsky traces this question through the whole history of European thought: from Thales, Parmenides, Heraclitus and the ancient Sceptics (Pyrrho, Carneades, Sextus Empiricus), through Augustine, the Scholastics and the dispute between nominalists and realists, to the Renaissance, Descartes, Locke, Berkeley and Hume, the French Enlightenment, Kant, Fichte, Schelling and Hegel, and on to Marxism, positivism, Schopenhauer, Nietzsche and Bergson. The book shows how optimistic theories of knowledge and sceptical doubt have interacted over two and a half millennia, and how knowledge gradually came to recognise itself as an active, constantly growing force. A clear historical guide to epistemology for students, teachers and all readers interested in philosophy.",
+   "cover": "covers/krivitsky_knowledge_and_reality_en.webp",
+   "file": null,
+   "links": {
+    "zenodo": "https://doi.org/10.5281/zenodo.25569516"
+   },
+   "url": "/en/knowledge-and-reality/"
+  },
+  {
+   "id": "krivitsky_knowledge_and_reality_fr",
+   "lang": "fr",
+   "slug": "knowledge-and-reality",
+   "volume": null,
+   "title": "Le problème du rapport entre la connaissance et la réalité dans la philosophie européenne classique. Du dogmatisme et du scepticisme au réalisme et à l’évolutionnisme",
+   "subtitle": null,
+   "description": "Comment la connaissance humaine peut-elle saisir la réalité, et quelles en sont les limites ? Lev Krivitski suit cette question à travers toute l’histoire de la pensée européenne : de Thalès, Parménide, Héraclite et des sceptiques antiques (Pyrrhon, Carnéade, Sextus Empiricus), en passant par saint Augustin, la scolastique et la querelle des nominalistes et des réalistes, jusqu’à la Renaissance, Descartes, Locke, Berkeley et Hume, les Lumières françaises, Kant, Fichte, Schelling et Hegel, puis le marxisme, le positivisme, Schopenhauer, Nietzsche et Bergson. Le livre montre comment les théories optimistes de la connaissance et le doute sceptique se sont répondu pendant vingt-cinq siècles, et comment la connaissance a fini par se reconnaître comme une force active et en croissance constante. Un guide historique clair de l’épistémologie pour les étudiants, les enseignants et tous les lecteurs de philosophie.",
+   "cover": "covers/krivitsky_knowledge_and_reality_fr.webp",
+   "file": null,
+   "links": {
+    "zenodo": "https://doi.org/10.5281/zenodo.25569522"
+   },
+   "url": "/fr/knowledge-and-reality/"
+  },
+  {
+   "id": "krivitsky_knowledge_and_reality_de",
+   "lang": "de",
+   "slug": "knowledge-and-reality",
+   "volume": null,
+   "title": "Das Problem des Verhältnisses von Erkenntnis und Wirklichkeit in der klassischen europäischen Philosophie. Vom Dogmatismus und Skeptizismus zum Realismus und Evolutionismus",
+   "subtitle": null,
+   "description": "Wie kann menschliche Erkenntnis die Wirklichkeit erfassen, und wo liegen ihre Grenzen? Lew Kriwizki verfolgt diese Frage durch die gesamte Geschichte des europäischen Denkens: von Thales, Parmenides, Heraklit und den antiken Skeptikern (Pyrrhon, Karneades, Sextus Empiricus) über Augustinus, die Scholastik und den Streit zwischen Nominalisten und Realisten bis zur Renaissance, zu Descartes, Locke, Berkeley und Hume, zur französischen Aufklärung, zu Kant, Fichte, Schelling und Hegel und weiter zu Marxismus, Positivismus, Schopenhauer, Nietzsche und Bergson. Das Buch zeigt, wie optimistische Erkenntnistheorien und skeptischer Zweifel zweieinhalb Jahrtausende lang aufeinander einwirkten und wie die Erkenntnis sich allmählich als aktive, stetig wachsende Kraft begriff. Ein klarer historischer Leitfaden zur Erkenntnistheorie für Studierende, Lehrende und alle philosophisch Interessierten.",
+   "cover": "covers/krivitsky_knowledge_and_reality_de.webp",
+   "file": null,
+   "links": {
+    "zenodo": "https://doi.org/10.5281/zenodo.25569548"
+   },
+   "url": "/de/knowledge-and-reality/"
+  },
+  {
+   "id": "krivitsky_knowledge_and_reality_it",
+   "lang": "it",
+   "slug": "knowledge-and-reality",
+   "volume": null,
+   "title": "Il problema del rapporto tra conoscenza e realtà nella filosofia europea classica. Dal dogmatismo e dallo scetticismo al realismo e all’evoluzionismo",
+   "subtitle": null,
+   "description": "In che modo la conoscenza umana può cogliere la realtà, e quali ne sono i limiti? Lev Krivickij segue questa domanda lungo tutta la storia del pensiero europeo: da Talete, Parmenide, Eraclito e gli scettici antichi (Pirrone, Carneade, Sesto Empirico), attraverso Agostino, la Scolastica e la disputa tra nominalisti e realisti, fino al Rinascimento, a Cartesio, Locke, Berkeley e Hume, all’Illuminismo francese, a Kant, Fichte, Schelling e Hegel, e poi al marxismo, al positivismo, a Schopenhauer, Nietzsche e Bergson. Il libro mostra come le teorie ottimistiche della conoscenza e il dubbio scettico si siano confrontati per venticinque secoli e come la conoscenza sia giunta a riconoscersi come forza attiva e in costante crescita. Una guida storica chiara alla teoria della conoscenza per studenti, docenti e lettori di filosofia.",
+   "cover": "covers/krivitsky_knowledge_and_reality_it.webp",
+   "file": null,
+   "links": {
+    "zenodo": "https://doi.org/10.5281/zenodo.25569550"
+   },
+   "url": "/it/knowledge-and-reality/"
+  },
+  {
+   "id": "krivitsky_knowledge_and_reality_es",
+   "lang": "es",
+   "slug": "knowledge-and-reality",
+   "volume": null,
+   "title": "El problema de la relación entre el conocimiento y la realidad en la filosofía europea clásica. Del dogmatismo y el escepticismo al realismo y el evolucionismo",
+   "subtitle": null,
+   "description": "¿Cómo puede el conocimiento humano captar la realidad y dónde están sus límites? Lev Krivitski sigue esta pregunta a lo largo de toda la historia del pensamiento europeo: desde Tales, Parménides, Heráclito y los escépticos antiguos (Pirrón, Carnéades, Sexto Empírico), pasando por san Agustín, la escolástica y la disputa entre nominalistas y realistas, hasta el Renacimiento, Descartes, Locke, Berkeley y Hume, la Ilustración francesa, Kant, Fichte, Schelling y Hegel, y después el marxismo, el positivismo, Schopenhauer, Nietzsche y Bergson. El libro muestra cómo las teorías optimistas del conocimiento y la duda escéptica han dialogado durante veinticinco siglos y cómo el conocimiento llegó a reconocerse como una fuerza activa y en constante crecimiento. Una guía histórica clara de la teoría del conocimiento para estudiantes, profesores y lectores de filosofía.",
+   "cover": "covers/krivitsky_knowledge_and_reality_es.webp",
+   "file": null,
+   "links": {
+    "zenodo": "https://doi.org/10.5281/zenodo.25569567"
+   },
+   "url": "/es/knowledge-and-reality/"
+  },
+  {
+   "id": "krivitsky_knowledge_and_reality_he",
+   "lang": "he",
+   "slug": "knowledge-and-reality",
+   "volume": null,
+   "title": "בעיית היחס בין ידע למציאות בפילוסופיה האירופית הקלאסית. מדוגמטיזם וספקנות לריאליזם ואבולוציוניזם",
+   "subtitle": null,
+   "description": "כיצד יכול הידע האנושי לתפוס את המציאות, והיכן גבולותיו? לב קריביצקי עוקב אחר שאלה זו לאורך כל תולדות המחשבה האירופית: מתאלס, פרמנידס, הרקליטוס והספקנים הקדומים (פירון, קרנאדס, סקסטוס אמפיריקוס), דרך אוגוסטינוס, הסכולסטיקה והוויכוח בין הנומינליסטים לריאליסטים, ועד הרנסנס, דקארט, לוק, ברקלי ויום, ההשכלה הצרפתית, קאנט, פיכטה, שלינג והגל, ומשם למרקסיזם, לפוזיטיביזם, לשופנהאואר, ניטשה וברגסון. הספר מראה כיצד תורות הכרה אופטימיות והספק הספקני השפיעו זו על זה במשך אלפיים וחמש מאות שנה, וכיצד הידע הכיר בהדרגה בעצמו ככוח פעיל ומתפתח תמיד. מדריך היסטורי בהיר לתורת ההכרה לסטודנטים, למורים ולכל המתעניינים בפילוסופיה.",
+   "cover": "covers/krivitsky_knowledge_and_reality_he.webp",
+   "file": null,
+   "links": {
+    "zenodo": "https://doi.org/10.5281/zenodo.25569631"
+   },
+   "url": "/he/knowledge-and-reality/"
   }
  ],
  "i18n": {
