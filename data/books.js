@@ -1926,7 +1926,8 @@ window.LIBRARY = {
    "cover": "covers/krivitsky_knowledge_and_reality_en.webp",
    "file": null,
    "links": {
-    "zenodo": "https://doi.org/10.5281/zenodo.25569516"
+    "zenodo": "https://doi.org/10.5281/zenodo.25569516",
+    "archive": "https://archive.org/details/krivitsky-knowledge-and-reality-en"
    },
    "url": "/en/knowledge-and-reality/"
   },
@@ -1941,7 +1942,8 @@ window.LIBRARY = {
    "cover": "covers/krivitsky_knowledge_and_reality_fr.webp",
    "file": null,
    "links": {
-    "zenodo": "https://doi.org/10.5281/zenodo.25569522"
+    "zenodo": "https://doi.org/10.5281/zenodo.25569522",
+    "archive": "https://archive.org/details/krivitsky-knowledge-and-reality-fr"
    },
    "url": "/fr/knowledge-and-reality/"
   },
@@ -1956,7 +1958,8 @@ window.LIBRARY = {
    "cover": "covers/krivitsky_knowledge_and_reality_de.webp",
    "file": null,
    "links": {
-    "zenodo": "https://doi.org/10.5281/zenodo.25569548"
+    "zenodo": "https://doi.org/10.5281/zenodo.25569548",
+    "archive": "https://archive.org/details/krivitsky-knowledge-and-reality-de"
    },
    "url": "/de/knowledge-and-reality/"
   },
@@ -1971,7 +1974,8 @@ window.LIBRARY = {
    "cover": "covers/krivitsky_knowledge_and_reality_it.webp",
    "file": null,
    "links": {
-    "zenodo": "https://doi.org/10.5281/zenodo.25569550"
+    "zenodo": "https://doi.org/10.5281/zenodo.25569550",
+    "archive": "https://archive.org/details/krivitsky-knowledge-and-reality-it"
    },
    "url": "/it/knowledge-and-reality/"
   },
@@ -1986,7 +1990,8 @@ window.LIBRARY = {
    "cover": "covers/krivitsky_knowledge_and_reality_es.webp",
    "file": null,
    "links": {
-    "zenodo": "https://doi.org/10.5281/zenodo.25569567"
+    "zenodo": "https://doi.org/10.5281/zenodo.25569567",
+    "archive": "https://archive.org/details/krivitsky-knowledge-and-reality-es"
    },
    "url": "/es/knowledge-and-reality/"
   },
