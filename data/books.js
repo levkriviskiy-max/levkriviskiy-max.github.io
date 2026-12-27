@@ -58,9 +58,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22877044",
     "archive": "https://archive.org/details/krivitsky-historical-jesus-en",
     "figshare": "https://figshare.com/articles/book/Historical_Jesus_and_the_Church_of_Christ/34003428",
-    "osf": "https://osf.io/wu2bv/",
-    "dataverse": "https://doi.org/10.7910/DVN/RH7WY2",
-    "dans": "https://doi.org/10.17026/SS/IDDCA7"
+    "osf": "https://osf.io/wu2bv/"
    },
    "url": "/en/historical-jesus/"
   },
@@ -79,9 +77,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22877122",
     "archive": "https://archive.org/details/krivitsky-religion-of-communism-en",
     "figshare": "https://figshare.com/articles/book/A_History_of_the_Religion_of_Communism/34003431",
-    "osf": "https://osf.io/u7pg9/",
-    "dataverse": "https://doi.org/10.7910/DVN/MGXWY4",
-    "dans": "https://doi.org/10.17026/SS/9FNGXD"
+    "osf": "https://osf.io/u7pg9/"
    },
    "url": "/en/religion-of-communism/"
   },
@@ -100,9 +96,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22877147",
     "archive": "https://archive.org/details/krivitsky-path-of-meditation-en",
     "figshare": "https://figshare.com/articles/book/The_Path_of_Meditation_Psychotechnology_of_Health/34003434",
-    "osf": "https://osf.io/yq3gk/",
-    "dataverse": "https://doi.org/10.7910/DVN/SGCTYW",
-    "dans": "https://doi.org/10.17026/SS/XE2QTB"
+    "osf": "https://osf.io/yq3gk/"
    },
    "url": "/en/path-of-meditation/"
   },
@@ -121,9 +115,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22877176",
     "archive": "https://archive.org/details/krivitsky-modern-humanism-en",
     "figshare": "https://figshare.com/articles/book/Contemporary_Humanism_Worldview_Knowledge_Faith_Part_One_Worldview/34003437",
-    "osf": "https://osf.io/b9nq4/",
-    "dataverse": "https://doi.org/10.7910/DVN/Q3YUMG",
-    "dans": "https://doi.org/10.17026/SS/Y8ZT7G"
+    "osf": "https://osf.io/b9nq4/"
    },
    "url": "/en/modern-humanism/"
   },
@@ -142,9 +134,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22877207",
     "archive": "https://archive.org/details/krivitsky-creation-of-health-en",
     "figshare": "https://figshare.com/articles/book/Creation_of_Health/34003440",
-    "osf": "https://osf.io/5y9uh/",
-    "dataverse": "https://doi.org/10.7910/DVN/J715R3",
-    "dans": "https://doi.org/10.17026/SS/UHKXLS"
+    "osf": "https://osf.io/5y9uh/"
    },
    "url": "/en/creation-of-health/"
   },
@@ -163,9 +153,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22877234",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v01-en",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_One_Universal_Evolutionism_as_a_System/34003443",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/en/universal-evolutionism/volume-1/"
   },
@@ -184,9 +172,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22877515",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v10-en",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Ten_Prospects_for_the_Development_of_Biological_Evolutionism/34003446",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/en/universal-evolutionism/volume-10/"
   },
@@ -204,9 +190,7 @@ window.LIBRARY = {
     "wordpress": "https://levkrivickiy.wordpress.com/2026/10/05/universal-evolutionism-the-history-of-nature-and-the-general-theory-of-evolution-volume-2/",
     "zenodo": "https://doi.org/10.5281/zenodo.22877283",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Two_The_Universe_of_Science_Cosmic_Systems_and_Extraterrestrial_Civilizations/34003449",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/en/universal-evolutionism/volume-2/"
   },
@@ -224,9 +208,7 @@ window.LIBRARY = {
     "wordpress": "https://levkrivickiy.wordpress.com/2026/10/05/universal-evolutionism-the-history-of-nature-and-the-general-theory-of-evolution-volume-3/",
     "zenodo": "https://doi.org/10.5281/zenodo.22877305",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Three_The_Geological_and_Biological_History_of_the_Earth/34003452",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/en/universal-evolutionism/volume-3/"
   },
@@ -244,9 +226,7 @@ window.LIBRARY = {
     "wordpress": "https://levkrivickiy.wordpress.com/2026/10/05/universal-evolutionism-the-history-of-nature-and-the-general-theory-of-evolution-volume-4/",
     "zenodo": "https://doi.org/10.5281/zenodo.22877335",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Four_The_Origin_and_Evolution_of_Man/34003455",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/en/universal-evolutionism/volume-4/"
   },
@@ -264,9 +244,7 @@ window.LIBRARY = {
     "wordpress": "https://levkrivickiy.wordpress.com/2026/10/05/universal-evolutionism-the-history-of-nature-and-the-general-theory-of-evolution-volume-5/",
     "zenodo": "https://doi.org/10.5281/zenodo.22877357",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Five_Evolutionary_Theory_as_a_Scientific_and_Philosophical_Theory_and_Methodology_of_Evolutionary_Research_Philosophical_and_General_Evolutionism/34003458",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/en/universal-evolutionism/volume-5/"
   },
@@ -284,9 +262,7 @@ window.LIBRARY = {
     "wordpress": "https://levkrivickiy.wordpress.com/2026/10/05/universal-evolutionism-the-history-of-nature-and-the-general-theory-of-evolution-volume-6/",
     "zenodo": "https://doi.org/10.5281/zenodo.22877391",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Six_Classical_Evolutionism_in_Biology/34003461",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/en/universal-evolutionism/volume-6/"
   },
@@ -304,9 +280,7 @@ window.LIBRARY = {
     "wordpress": "https://levkrivickiy.wordpress.com/2026/10/05/universal-evolutionism-the-history-of-nature-and-the-general-theory-of-evolution-volume-7/",
     "zenodo": "https://doi.org/10.5281/zenodo.22877421",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Seven_Genetic_Evolutionism/34003464",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/en/universal-evolutionism/volume-7/"
   },
@@ -324,9 +298,7 @@ window.LIBRARY = {
     "wordpress": "https://levkrivickiy.wordpress.com/2026/10/05/universal-evolutionism-the-history-of-nature-and-the-general-theory-of-evolution-volume-8/",
     "zenodo": "https://doi.org/10.5281/zenodo.22877462",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Eight_The_Synthetic_Theory_of_Evolution/34003467",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/en/universal-evolutionism/volume-8/"
   },
@@ -344,9 +316,7 @@ window.LIBRARY = {
     "wordpress": "https://levkrivickiy.wordpress.com/2026/10/05/universal-evolutionism-the-history-of-nature-and-the-general-theory-of-evolution-volume-9/",
     "zenodo": "https://doi.org/10.5281/zenodo.22877491",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Nine_The_Crisis_of_Synthetic_Evolutionary_Theory/34003470",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/en/universal-evolutionism/volume-9/"
   },
@@ -365,9 +335,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977081",
     "archive": "https://archive.org/details/krivitsky-historical-jesus-de",
     "figshare": "https://figshare.com/articles/book/Historischer_Jesus_und_die_Kirche_Christi/34003224",
-    "osf": "https://osf.io/wu2bv/",
-    "dataverse": "https://doi.org/10.7910/DVN/RH7WY2",
-    "dans": "https://doi.org/10.17026/SS/IDDCA7"
+    "osf": "https://osf.io/wu2bv/"
    },
    "url": "/de/historical-jesus/"
   },
@@ -386,9 +354,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977088",
     "archive": "https://archive.org/details/krivitsky-religion-of-communism-de",
     "figshare": "https://figshare.com/articles/book/Der_Kommunismus_als_Religion/34003227",
-    "osf": "https://osf.io/u7pg9/",
-    "dataverse": "https://doi.org/10.7910/DVN/MGXWY4",
-    "dans": "https://doi.org/10.17026/SS/9FNGXD"
+    "osf": "https://osf.io/u7pg9/"
    },
    "url": "/de/religion-of-communism/"
   },
@@ -407,9 +373,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977092",
     "archive": "https://archive.org/details/krivitsky-path-of-meditation-de",
     "figshare": "https://figshare.com/articles/book/Der_Weg_der_Meditation_Psychotechnologie_der_Gesundheit/34003230",
-    "osf": "https://osf.io/yq3gk/",
-    "dataverse": "https://doi.org/10.7910/DVN/SGCTYW",
-    "dans": "https://doi.org/10.17026/SS/XE2QTB"
+    "osf": "https://osf.io/yq3gk/"
    },
    "url": "/de/path-of-meditation/"
   },
@@ -428,9 +392,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977095",
     "archive": "https://archive.org/details/krivitsky-modern-humanism-de",
     "figshare": "https://figshare.com/articles/book/Moderner_Humanismus_Weltanschauung_Wissen_Glaube_Erster_Teil_Weltanschauung/34003233",
-    "osf": "https://osf.io/b9nq4/",
-    "dataverse": "https://doi.org/10.7910/DVN/Q3YUMG",
-    "dans": "https://doi.org/10.17026/SS/Y8ZT7G"
+    "osf": "https://osf.io/b9nq4/"
    },
    "url": "/de/modern-humanism/"
   },
@@ -449,9 +411,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977097",
     "archive": "https://archive.org/details/krivitsky-creation-of-health-de",
     "figshare": "https://figshare.com/articles/book/Schaffung_von_Gesundheit/34003236",
-    "osf": "https://osf.io/5y9uh/",
-    "dataverse": "https://doi.org/10.7910/DVN/J715R3",
-    "dans": "https://doi.org/10.17026/SS/UHKXLS"
+    "osf": "https://osf.io/5y9uh/"
    },
    "url": "/de/creation-of-health/"
   },
@@ -470,9 +430,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977100",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v01-de",
     "figshare": "https://figshare.com/articles/book/Allgemeiner_Evolutionismus_Geschichte_der_Natur_und_allgemeine_Evolutionstheorie_Band_1_Der_universelle_Evolutionismus_als_System/34003239",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/de/universal-evolutionism/volume-1/"
   },
@@ -491,9 +449,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977106",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v10-de",
     "figshare": "https://figshare.com/articles/book/Allgemeiner_Evolutionismus_Geschichte_der_Natur_und_allgemeine_Evolutionstheorie_Band_10_Perspektiven_der_Entwicklung_des_biologischen_Evolutionismus/34003242",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/de/universal-evolutionism/volume-10/"
   },
@@ -512,9 +468,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977108",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v02-de",
     "figshare": "https://figshare.com/articles/book/Allgemeiner_Evolutionismus_Geschichte_der_Natur_und_allgemeine_Evolutionstheorie_Band_2_Das_Universum_der_Wissenschaften_kosmische_Systeme_und_au_erirdische_Zivilisationen/34003245",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/de/universal-evolutionism/volume-2/"
   },
@@ -533,9 +487,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977112",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v03-de",
     "figshare": "https://figshare.com/articles/book/Allgemeiner_Evolutionismus_Geschichte_der_Natur_und_allgemeine_Evolutionstheorie_Band_3_Die_geologische_und_biologische_Geschichte_der_Erde/34003248",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/de/universal-evolutionism/volume-3/"
   },
@@ -554,9 +506,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977116",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v04-de",
     "figshare": "https://figshare.com/articles/book/Allgemeiner_Evolutionismus_Geschichte_der_Natur_und_allgemeine_Evolutionstheorie_Band_4_Ursprung_und_Evolution_des_Menschen/34003251",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/de/universal-evolutionism/volume-4/"
   },
@@ -575,9 +525,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977118",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v05-de",
     "figshare": "https://figshare.com/articles/book/Allgemeiner_Evolutionismus_Geschichte_der_Natur_und_allgemeine_Evolutionstheorie_Band_5_Evolutionstheorie_als_wissenschaftlich-philosophische_Theorie_und_Methodik_der_Evolutionsforschung_philosophischer_und_allgemeiner_Evolutionismus/34003254",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/de/universal-evolutionism/volume-5/"
   },
@@ -596,9 +544,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977120",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v06-de",
     "figshare": "https://figshare.com/articles/book/Allgemeiner_Evolutionismus_Geschichte_der_Natur_und_allgemeine_Evolutionstheorie_Band_6_Klassischer_Evolutionismus_in_der_Biologie/34003257",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/de/universal-evolutionism/volume-6/"
   },
@@ -617,9 +563,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977123",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v07-de",
     "figshare": "https://figshare.com/articles/book/Allgemeiner_Evolutionismus_Geschichte_der_Natur_und_allgemeine_Evolutionstheorie_Band_7_Genetischer_Evolutionismus/34003260",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/de/universal-evolutionism/volume-7/"
   },
@@ -638,9 +582,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977128",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v08-de",
     "figshare": "https://figshare.com/articles/book/Allgemeiner_Evolutionismus_Geschichte_der_Natur_und_allgemeine_Evolutionstheorie_Band_8_Die_synthetische_Evolutionstheorie/34003263",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/de/universal-evolutionism/volume-8/"
   },
@@ -659,9 +601,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977131",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v09-de",
     "figshare": "https://figshare.com/articles/book/Allgemeiner_Evolutionismus_Geschichte_der_Natur_und_allgemeine_Evolutionstheorie_Band_9_Die_Krise_der_synthetischen_Evolutionstheorie/34003266",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/de/universal-evolutionism/volume-9/"
   },
@@ -680,9 +620,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977133",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v10-he",
     "figshare": "https://figshare.com/articles/book/________10______/34003269",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/he/universal-evolutionism/volume-10/"
   },
@@ -701,9 +639,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977135",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v01-he",
     "figshare": "https://figshare.com/articles/book/________1_____/34003272",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/he/universal-evolutionism/volume-1/"
   },
@@ -722,9 +658,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977137",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v02-he",
     "figshare": "https://figshare.com/articles/book/________2_______/34003275",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/he/universal-evolutionism/volume-2/"
   },
@@ -743,9 +677,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977139",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v03-he",
     "figshare": "https://figshare.com/articles/book/________3______/34003278",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/he/universal-evolutionism/volume-3/"
   },
@@ -764,9 +696,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977141",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v04-he",
     "figshare": "https://figshare.com/articles/book/________4___/34003281",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/he/universal-evolutionism/volume-4/"
   },
@@ -785,9 +715,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977145",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v05-he",
     "figshare": "https://figshare.com/articles/book/________5____-_________/34003284",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/he/universal-evolutionism/volume-5/"
   },
@@ -806,9 +734,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977147",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v06-he",
     "figshare": "https://figshare.com/articles/book/________6____/34003287",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/he/universal-evolutionism/volume-6/"
   },
@@ -827,9 +753,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977150",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v07-he",
     "figshare": "https://figshare.com/articles/book/________7___/34003290",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/he/universal-evolutionism/volume-7/"
   },
@@ -848,9 +772,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977154",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v08-he",
     "figshare": "https://figshare.com/articles/book/________8____/34003293",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/he/universal-evolutionism/volume-8/"
   },
@@ -869,9 +791,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977156",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v09-he",
     "figshare": "https://figshare.com/articles/book/________9______/34003296",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/he/universal-evolutionism/volume-9/"
   },
@@ -890,9 +810,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977158",
     "archive": "https://archive.org/details/krivitsky-historical-jesus-it",
     "figshare": "https://figshare.com/articles/book/Ges_storico_e_la_Chiesa_di_Cristo/34003299",
-    "osf": "https://osf.io/wu2bv/",
-    "dataverse": "https://doi.org/10.7910/DVN/RH7WY2",
-    "dans": "https://doi.org/10.17026/SS/IDDCA7"
+    "osf": "https://osf.io/wu2bv/"
    },
    "url": "/it/historical-jesus/"
   },
@@ -911,9 +829,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977164",
     "archive": "https://archive.org/details/krivitsky-religion-of-communism-it",
     "figshare": "https://figshare.com/articles/book/Il_comunismo_come_religione/34003302",
-    "osf": "https://osf.io/u7pg9/",
-    "dataverse": "https://doi.org/10.7910/DVN/MGXWY4",
-    "dans": "https://doi.org/10.17026/SS/9FNGXD"
+    "osf": "https://osf.io/u7pg9/"
    },
    "url": "/it/religion-of-communism/"
   },
@@ -932,9 +848,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977167",
     "archive": "https://archive.org/details/krivitsky-path-of-meditation-it",
     "figshare": "https://figshare.com/articles/book/La_via_della_meditazione_Psicotecnologia_della_salute/34003305",
-    "osf": "https://osf.io/yq3gk/",
-    "dataverse": "https://doi.org/10.7910/DVN/SGCTYW",
-    "dans": "https://doi.org/10.17026/SS/XE2QTB"
+    "osf": "https://osf.io/yq3gk/"
    },
    "url": "/it/path-of-meditation/"
   },
@@ -953,9 +867,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977169",
     "archive": "https://archive.org/details/krivitsky-modern-humanism-it",
     "figshare": "https://figshare.com/articles/book/Umanesimo_contemporaneo_Visione_del_mondo_conoscenza_fede_Prima_parte_visione_del_mondo/34003308",
-    "osf": "https://osf.io/b9nq4/",
-    "dataverse": "https://doi.org/10.7910/DVN/Q3YUMG",
-    "dans": "https://doi.org/10.17026/SS/Y8ZT7G"
+    "osf": "https://osf.io/b9nq4/"
    },
    "url": "/it/modern-humanism/"
   },
@@ -974,9 +886,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977173",
     "archive": "https://archive.org/details/krivitsky-creation-of-health-it",
     "figshare": "https://figshare.com/articles/book/Creazione_della_salute/34003311",
-    "osf": "https://osf.io/5y9uh/",
-    "dataverse": "https://doi.org/10.7910/DVN/J715R3",
-    "dans": "https://doi.org/10.17026/SS/UHKXLS"
+    "osf": "https://osf.io/5y9uh/"
    },
    "url": "/it/creation-of-health/"
   },
@@ -995,9 +905,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977178",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v01-it",
     "figshare": "https://figshare.com/articles/book/Evoluzionismo_universale_Storia_della_natura_e_teoria_generale_dell_evoluzione_Volume_1_L_evoluzionismo_universale_come_sistema/34003314",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/it/universal-evolutionism/volume-1/"
   },
@@ -1016,9 +924,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977180",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v10-it",
     "figshare": "https://figshare.com/articles/book/Evoluzionismo_universale_Storia_della_natura_e_teoria_generale_dell_evoluzione_Volume_10_Prospettive_di_sviluppo_dell_evoluzionismo_biologico/34003317",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/it/universal-evolutionism/volume-10/"
   },
@@ -1037,9 +943,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977182",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v02-it",
     "figshare": "https://figshare.com/articles/book/Evoluzionismo_universale_Storia_della_natura_e_teoria_generale_dell_evoluzione_Volume_2_L_universo_delle_scienze_i_sistemi_cosmici_e_le_civilt_extraterrestri/34003320",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/it/universal-evolutionism/volume-2/"
   },
@@ -1058,9 +962,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977185",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v03-it",
     "figshare": "https://figshare.com/articles/book/Evoluzionismo_universale_Storia_della_natura_e_teoria_generale_dell_evoluzione_Volume_3_La_storia_geologica_e_biologica_della_Terra/34003323",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/it/universal-evolutionism/volume-3/"
   },
@@ -1079,9 +981,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977191",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v04-it",
     "figshare": "https://figshare.com/articles/book/Evoluzionismo_universale_Storia_della_natura_e_teoria_generale_dell_evoluzione_Volume_4_Origine_ed_evoluzione_dell_uomo/34003326",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/it/universal-evolutionism/volume-4/"
   },
@@ -1100,9 +1000,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977197",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v05-it",
     "figshare": "https://figshare.com/articles/book/Evoluzionismo_universale_Storia_della_natura_e_teoria_generale_dell_evoluzione_Volume_5_L_evoluzionismo_come_teoria_scientifico-filosofica_e_metodologia_dello_studio_dell_evoluzione_evoluzionismo_filosofico_e_generale/34003329",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/it/universal-evolutionism/volume-5/"
   },
@@ -1121,9 +1019,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977199",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v06-it",
     "figshare": "https://figshare.com/articles/book/Evoluzionismo_universale_Storia_della_natura_e_teoria_generale_dell_evoluzione_Volume_6_L_evoluzionismo_classico_in_biologia/34003332",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/it/universal-evolutionism/volume-6/"
   },
@@ -1142,9 +1038,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977201",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v07-it",
     "figshare": "https://figshare.com/articles/book/Evoluzionismo_universale_Storia_della_natura_e_teoria_generale_dell_evoluzione_Volume_7_L_evoluzionismo_genetico/34003335",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/it/universal-evolutionism/volume-7/"
   },
@@ -1163,9 +1057,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977203",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v08-it",
     "figshare": "https://figshare.com/articles/book/Evoluzionismo_universale_Storia_della_natura_e_teoria_generale_dell_evoluzione_Volume_8_La_teoria_sintetica_dell_evoluzione/34003338",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/it/universal-evolutionism/volume-8/"
   },
@@ -1184,9 +1076,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977207",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v09-it",
     "figshare": "https://figshare.com/articles/book/Evoluzionismo_universale_Storia_della_natura_e_teoria_generale_dell_evoluzione_Volume_9_La_crisi_della_teoria_sintetica_dell_evoluzione/34003341",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/it/universal-evolutionism/volume-9/"
   },
@@ -1205,9 +1095,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977209",
     "archive": "https://archive.org/details/krivitsky-historical-jesus-es",
     "figshare": "https://figshare.com/articles/book/Jes_s_hist_rico_y_la_Iglesia_de_Cristo/34003344",
-    "osf": "https://osf.io/wu2bv/",
-    "dataverse": "https://doi.org/10.7910/DVN/RH7WY2",
-    "dans": "https://doi.org/10.17026/SS/IDDCA7"
+    "osf": "https://osf.io/wu2bv/"
    },
    "url": "/es/historical-jesus/"
   },
@@ -1226,9 +1114,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977213",
     "archive": "https://archive.org/details/krivitsky-religion-of-communism-es",
     "figshare": "https://figshare.com/articles/book/El_comunismo_como_religi_n/34003347",
-    "osf": "https://osf.io/u7pg9/",
-    "dataverse": "https://doi.org/10.7910/DVN/MGXWY4",
-    "dans": "https://doi.org/10.17026/SS/9FNGXD"
+    "osf": "https://osf.io/u7pg9/"
    },
    "url": "/es/religion-of-communism/"
   },
@@ -1247,9 +1133,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977215",
     "archive": "https://archive.org/details/krivitsky-path-of-meditation-es",
     "figshare": "https://figshare.com/articles/book/El_camino_de_la_meditaci_n_Psicotecnolog_a_de_la_salud/34003350",
-    "osf": "https://osf.io/yq3gk/",
-    "dataverse": "https://doi.org/10.7910/DVN/SGCTYW",
-    "dans": "https://doi.org/10.17026/SS/XE2QTB"
+    "osf": "https://osf.io/yq3gk/"
    },
    "url": "/es/path-of-meditation/"
   },
@@ -1268,9 +1152,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977217",
     "archive": "https://archive.org/details/krivitsky-modern-humanism-es",
     "figshare": "https://figshare.com/articles/book/El_humanismo_contempor_neo_Visi_n_del_mundo_conocimiento_fe_Primera_parte_visi_n_del_mundo/34003353",
-    "osf": "https://osf.io/b9nq4/",
-    "dataverse": "https://doi.org/10.7910/DVN/Q3YUMG",
-    "dans": "https://doi.org/10.17026/SS/Y8ZT7G"
+    "osf": "https://osf.io/b9nq4/"
    },
    "url": "/es/modern-humanism/"
   },
@@ -1289,9 +1171,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977219",
     "archive": "https://archive.org/details/krivitsky-creation-of-health-es",
     "figshare": "https://figshare.com/articles/book/Creaci_n_de_salud/34003356",
-    "osf": "https://osf.io/5y9uh/",
-    "dataverse": "https://doi.org/10.7910/DVN/J715R3",
-    "dans": "https://doi.org/10.17026/SS/UHKXLS"
+    "osf": "https://osf.io/5y9uh/"
    },
    "url": "/es/creation-of-health/"
   },
@@ -1310,9 +1190,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977221",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v01-es",
     "figshare": "https://figshare.com/articles/book/Evolucionismo_universal_Historia_de_la_naturaleza_y_teor_a_general_de_la_evoluci_n_Tomo_1_El_evolucionismo_universal_como_sistema/34003359",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/es/universal-evolutionism/volume-1/"
   },
@@ -1331,9 +1209,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977225",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v10-es",
     "figshare": "https://figshare.com/articles/book/Evolucionismo_universal_Historia_de_la_naturaleza_y_teor_a_general_de_la_evoluci_n_Tomo_10_Perspectivas_de_desarrollo_del_evolucionismo_biol_gico/34003362",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/es/universal-evolutionism/volume-10/"
   },
@@ -1352,9 +1228,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977228",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v02-es",
     "figshare": "https://figshare.com/articles/book/Evolucionismo_universal_Historia_de_la_naturaleza_y_teor_a_general_de_la_evoluci_n_Tomo_2_El_universo_de_la_ciencia_los_sistemas_c_smicos_y_las_civilizaciones_extraterrestres/34003365",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/es/universal-evolutionism/volume-2/"
   },
@@ -1373,9 +1247,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977230",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v03-es",
     "figshare": "https://figshare.com/articles/book/Evolucionismo_universal_Historia_de_la_naturaleza_y_teor_a_general_de_la_evoluci_n_Tomo_3_La_historia_geol_gica_y_biol_gica_de_la_Tierra/34003368",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/es/universal-evolutionism/volume-3/"
   },
@@ -1394,9 +1266,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977234",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v04-es",
     "figshare": "https://figshare.com/articles/book/Evolucionismo_universal_Historia_de_la_naturaleza_y_teor_a_general_de_la_evoluci_n_Tomo_4_Origen_y_evoluci_n_del_ser_humano/34003371",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/es/universal-evolutionism/volume-4/"
   },
@@ -1415,9 +1285,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977238",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v05-es",
     "figshare": "https://figshare.com/articles/book/Evolucionismo_universal_Historia_de_la_naturaleza_y_teor_a_general_de_la_evoluci_n_Tomo_5_La_evolutica_como_teor_a_cient_fico-filos_fica_y_metodolog_a_del_estudio_de_la_evoluci_n_evolucionismo_filos_fico_y_general/34003374",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/es/universal-evolutionism/volume-5/"
   },
@@ -1436,9 +1304,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977242",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v06-es",
     "figshare": "https://figshare.com/articles/book/Evolucionismo_universal_Historia_de_la_naturaleza_y_teor_a_general_de_la_evoluci_n_Tomo_6_El_evolucionismo_cl_sico_en_biolog_a/34003377",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/es/universal-evolutionism/volume-6/"
   },
@@ -1457,9 +1323,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977245",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v07-es",
     "figshare": "https://figshare.com/articles/book/Evolucionismo_universal_Historia_de_la_naturaleza_y_teor_a_general_de_la_evoluci_n_Tomo_7_Evolucionismo_gen_tico/34003380",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/es/universal-evolutionism/volume-7/"
   },
@@ -1478,9 +1342,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977249",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v08-es",
     "figshare": "https://figshare.com/articles/book/Evolucionismo_universal_Historia_de_la_naturaleza_y_teor_a_general_de_la_evoluci_n_Tomo_8_Teor_a_sint_tica_de_la_evoluci_n/34003383",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/es/universal-evolutionism/volume-8/"
   },
@@ -1499,9 +1361,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977255",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v09-es",
     "figshare": "https://figshare.com/articles/book/Evolucionismo_universal_Historia_de_la_naturaleza_y_teor_a_general_de_la_evoluci_n_Tomo_9_La_crisis_de_la_teor_a_sint_tica_de_la_evoluci_n/34003386",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/es/universal-evolutionism/volume-9/"
   },
@@ -1520,9 +1380,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977257",
     "archive": "https://archive.org/details/krivitsky-historical-jesus-fr",
     "figshare": "https://figshare.com/articles/book/J_sus_historique_et_l_glise_du_Christ/34003215",
-    "osf": "https://osf.io/wu2bv/",
-    "dataverse": "https://doi.org/10.7910/DVN/RH7WY2",
-    "dans": "https://doi.org/10.17026/SS/IDDCA7"
+    "osf": "https://osf.io/wu2bv/"
    },
    "url": "/fr/historical-jesus/"
   },
@@ -1541,9 +1399,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977263",
     "archive": "https://archive.org/details/krivitsky-religion-of-communism-fr",
     "figshare": "https://figshare.com/articles/book/Le_communisme_comme_religion/34003221",
-    "osf": "https://osf.io/u7pg9/",
-    "dataverse": "https://doi.org/10.7910/DVN/MGXWY4",
-    "dans": "https://doi.org/10.17026/SS/9FNGXD"
+    "osf": "https://osf.io/u7pg9/"
    },
    "url": "/fr/religion-of-communism/"
   },
@@ -1562,9 +1418,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977267",
     "archive": "https://archive.org/details/krivitsky-path-of-meditation-fr",
     "figshare": "https://figshare.com/articles/book/La_voie_de_la_m_ditation_Psychotechnologie_de_la_sant_/34003389",
-    "osf": "https://osf.io/yq3gk/",
-    "dataverse": "https://doi.org/10.7910/DVN/SGCTYW",
-    "dans": "https://doi.org/10.17026/SS/XE2QTB"
+    "osf": "https://osf.io/yq3gk/"
    },
    "url": "/fr/path-of-meditation/"
   },
@@ -1583,9 +1437,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977269",
     "archive": "https://archive.org/details/krivitsky-modern-humanism-fr",
     "figshare": "https://figshare.com/articles/book/L_humanisme_contemporain_Vision_du_monde_connaissance_foi_Premi_re_partie_vision_du_monde/34003392",
-    "osf": "https://osf.io/b9nq4/",
-    "dataverse": "https://doi.org/10.7910/DVN/Q3YUMG",
-    "dans": "https://doi.org/10.17026/SS/Y8ZT7G"
+    "osf": "https://osf.io/b9nq4/"
    },
    "url": "/fr/modern-humanism/"
   },
@@ -1604,9 +1456,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977271",
     "archive": "https://archive.org/details/krivitsky-creation-of-health-fr",
     "figshare": "https://figshare.com/articles/book/Cr_ation_de_la_sant_/34003395",
-    "osf": "https://osf.io/5y9uh/",
-    "dataverse": "https://doi.org/10.7910/DVN/J715R3",
-    "dans": "https://doi.org/10.17026/SS/UHKXLS"
+    "osf": "https://osf.io/5y9uh/"
    },
    "url": "/fr/creation-of-health/"
   },
@@ -1625,9 +1475,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977273",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v01-fr",
     "figshare": "https://figshare.com/articles/book/L_volutionnisme_universel_Histoire_de_la_nature_et_th_orie_g_n_rale_de_l_volution_Tome_1_L_volutionnisme_universel_en_tant_que_syst_me/34003398",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/fr/universal-evolutionism/volume-1/"
   },
@@ -1646,9 +1494,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977275",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v10-fr",
     "figshare": "https://figshare.com/articles/book/L_volutionnisme_universel_Histoire_de_la_nature_et_th_orie_g_n_rale_de_l_volution_Tome_10_Perspectives_de_d_veloppement_de_l_volutionnisme_biologique/34003401",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/fr/universal-evolutionism/volume-10/"
   },
@@ -1667,9 +1513,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977277",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v02-fr",
     "figshare": "https://figshare.com/articles/book/L_volutionnisme_universel_Histoire_de_la_nature_et_th_orie_g_n_rale_de_l_volution_Tome_2_L_univers_des_sciences_les_syst_mes_cosmiques_et_les_civilisations_extraterrestres/34003404",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/fr/universal-evolutionism/volume-2/"
   },
@@ -1688,9 +1532,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977281",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v03-fr",
     "figshare": "https://figshare.com/articles/book/L_volutionnisme_universel_Histoire_de_la_nature_et_th_orie_g_n_rale_de_l_volution_Tome_3_L_histoire_g_ologique_et_biologique_de_la_Terre/34003407",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/fr/universal-evolutionism/volume-3/"
   },
@@ -1709,9 +1551,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977285",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v04-fr",
     "figshare": "https://figshare.com/articles/book/L_volutionnisme_universel_Histoire_de_la_nature_et_th_orie_g_n_rale_de_l_volution_Tome_4_Origine_et_volution_de_l_homme/34003410",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/fr/universal-evolutionism/volume-4/"
   },
@@ -1730,9 +1570,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977291",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v05-fr",
     "figshare": "https://figshare.com/articles/book/L_volutionnisme_universel_Histoire_de_la_nature_et_th_orie_g_n_rale_de_l_volution_Tome_5_L_volutionnisme_en_tant_que_th_orie_scientifique_et_philosophique_et_m_thodologie_de_la_recherche_volutionnaire_l_volutionnisme_philosophique_et_g_n_ra/34003413",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/fr/universal-evolutionism/volume-5/"
   },
@@ -1751,9 +1589,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977295",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v06-fr",
     "figshare": "https://figshare.com/articles/book/L_volutionnisme_universel_Histoire_de_la_nature_et_th_orie_g_n_rale_de_l_volution_Tome_6_L_volutionnisme_classique_en_biologie/34003416",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/fr/universal-evolutionism/volume-6/"
   },
@@ -1772,9 +1608,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977299",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v07-fr",
     "figshare": "https://figshare.com/articles/book/L_volutionnisme_universel_Histoire_de_la_nature_et_th_orie_g_n_rale_de_l_volution_Tome_7_L_volutionnisme_g_n_tique/34003419",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/fr/universal-evolutionism/volume-7/"
   },
@@ -1793,9 +1627,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977305",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v08-fr",
     "figshare": "https://figshare.com/articles/book/L_volutionnisme_universel_Histoire_de_la_nature_et_th_orie_g_n_rale_de_l_volution_Tome_8_La_th_orie_synth_tique_de_l_volution/34003422",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/fr/universal-evolutionism/volume-8/"
   },
@@ -1814,9 +1646,7 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977307",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v09-fr",
     "figshare": "https://figshare.com/articles/book/L_volutionnisme_universel_Histoire_de_la_nature_et_th_orie_g_n_rale_de_l_volution_Tome_9_La_crise_de_la_th_orie_synth_tique_de_l_volution/34003425",
-    "osf": "https://osf.io/8awve/",
-    "dataverse": "https://doi.org/10.7910/DVN/XJ0TZ0",
-    "dans": "https://doi.org/10.17026/SS/25KRHX"
+    "osf": "https://osf.io/8awve/"
    },
    "url": "/fr/universal-evolutionism/volume-9/"
   },

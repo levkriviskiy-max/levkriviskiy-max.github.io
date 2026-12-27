@@ -26,16 +26,29 @@ table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{padding:7px 8px
 th{color:var(--ink2);font-weight:600;cursor:pointer;user-select:none;background:var(--card)}
 td:first-child,th:first-child{text-align:left;white-space:normal;min-width:260px}td.num{font-variant-numeric:tabular-nums}
 .lang{display:inline-block;font-size:11px;color:var(--ink2);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:6px;text-transform:uppercase}
-#chart{position:relative;height:230px}#chart svg{width:100%;height:100%}
-#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:6px;font-size:12px;display:none;white-space:nowrap}
+
+.ch{position:relative;height:230px}.ch svg{width:100%;height:100%}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:6px;font-size:12px;display:none;white-space:nowrap}
 .note{color:var(--muted);font-size:13px;margin-top:8px}
 .post{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.post:last-child{border:0}
 .post .src{width:84px;flex:none;color:var(--ink2);font-size:12px}.post .t{flex:1;font-size:13.5px;min-width:0}.post .m{color:var(--ink2);font-size:12px;text-align:right;white-space:nowrap}
+#login{max-width:360px;margin:12vh auto 0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+#login h1{margin-bottom:14px}#login input{width:100%;margin:6px 0}#login button{width:100%;margin-top:10px;padding:9px;border:0;border-radius:8px;background:var(--acc);color:#fff;font:inherit;cursor:pointer}
+#login .err{color:#c0392b;font-size:13px;min-height:18px;margin-top:8px}#app{display:none}.out{float:right;font-size:13px}
+.src-list{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink2)}.src-list li{margin:3px 0}
 a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
-<main>
+<form id="login" autocomplete="on">
+ <h1>Статистика книг</h1>
+ <div class="sub" style="margin-bottom:10px">Доступ только для допущенных пользователей.</div>
+ <input id="lg" name="username" autocomplete="username" placeholder="Логин" required>
+ <input id="pw" name="password" type="password" autocomplete="current-password" placeholder="Пароль" required>
+ <button>Войти</button><div class="err" id="err"></div>
+</form>
+<main id="app">
+<a href="#" class="out" id="logout">Выйти</a>
 <h1>Статистика книг</h1>
 <div class="sub" id="upd">загрузка…</div>
 
@@ -50,9 +63,13 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 
 <div class="tiles" id="tiles"></div>
 
-<h2>Прирост просмотров и скачиваний по дням</h2>
-<div class="card"><div id="chart"><div id="tip"></div></div>
-<div class="note">Все площадки вместе (Zenodo, Internet Archive, Figshare). Счётчики снимаются каждые 6 часов; столбик — прирост за день.</div></div>
+<h2>Прирост просмотров и скачиваний книг по дням</h2>
+<div class="card"><div id="chart" class="ch"><div class="tip"></div></div>
+<div class="note">Zenodo, Internet Archive, Figshare и OSF вместе. Площадки отдают только накопленные счётчики, поэтому прирост за день считается по снимкам (каждые 6 часов) — история копится с 27.12.2026.</div></div>
+
+<h2>Просмотры страниц в Wikimedia по дням</h2>
+<div class="card"><div id="wchart" class="ch"><div class="tip"></div></div>
+<div class="note" id="wnote"></div></div>
 
 <h2>Посещения сайта</h2>
 <div class="card" id="visits"></div>
@@ -62,20 +79,73 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 
 <h2>Посты в соцсетях</h2>
 <div class="card" id="posts"></div>
+
+<h2>Источники данных</h2>
+<div class="card"><ul class="src-list">
+ <li><b>Считаются:</b> Zenodo (просмотры, скачивания, уникальные), Internet Archive (просмотры), Figshare (просмотры, скачивания), OSF (скачивания файлов), Open Library (читатели: «хочу прочитать», «читаю», «прочитал»), OpenAlex (цитирования), Wikimedia — Wikibooks, Wikisource, Wikidata (просмотры по дням, без ботов), Telegram, Bluesky, Mastodon.</li>
+ <li><b>Нет открытой статистики:</b> WordPress.com (просмотры видит только владелец блога), Academia.edu, PhilPeople, ResearchGate (книги туда не загружены, у площадок нет API).</li>
+ <li><b>Ещё не опубликованы:</b> Harvard Dataverse и DANS (наборы на проверке у модераторов), HAL (на модерации) — появятся после публикации.</li>
+</ul></div>
 </main>
 <script>
-const F = 5;
-const COLS = ["Zenodo · просм.", "Zenodo · скач.", "Archive · просм.", "Figshare · просм.", "Figshare · скач."];
+const COLS = ["Zenodo · просм.", "Zenodo · скач.", "Archive · просм.", "Figshare · просм.", "Figshare · скач.",
+  "Zenodo · уник. просм.", "Zenodo · уник. скач.", "OSF · скач.", "Open Library · читатели", "Цитирования"];
+const VIEWS = [0, 2, 3], DLS = [1, 4, 7], TOTAL = [...VIEWS, ...DLS];
+const F = COLS.length, TOT = F;
+const WIKI = {"he.wikibooks.org": "Wikibooks (иврит)", "he.wikisource.org": "Wikisource (иврит)", "www.wikidata.org": "Wikidata"};
 const fmt = n => n == null ? "—" : n.toLocaleString("ru-RU");
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const $ = s => document.querySelector(s);
-let H, B, P, period = 7, sortCol = 5, sortDir = -1;
+const ub64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const b64 = a => btoa(String.fromCharCode(...new Uint8Array(a)));
+let H, B, P, period = 7, sortCol = TOT, sortDir = -1;
 
-async function load() {
+// ---------- вход: данные зашифрованы (AES-256-GCM), ключ открывается только паролем допущенного пользователя ----------
+async function aes(raw, box) {
+  const k = await crypto.subtle.importKey("raw", raw, "AES-GCM", false, ["decrypt"]);
+  return crypto.subtle.decrypt({name: "AES-GCM", iv: ub64(box.iv)}, k, ub64(box.ct));
+}
+async function vault() { return fetch("/data/stats/vault.json?" + Date.now(), {cache: "no-store"}).then(r => r.json()); }
+async function uidOf(V, login) {
+  const salt = ub64(V.uid_salt), l = new TextEncoder().encode(login.trim().toLowerCase());
+  const buf = new Uint8Array(salt.length + l.length); buf.set(salt); buf.set(l, salt.length);
+  return [...new Uint8Array(await crypto.subtle.digest("SHA-256", buf))].map(x => x.toString(16).padStart(2, "0")).join("");
+}
+async function openVault(V, wrapRaw, entry) {
+  const key = await aes(wrapRaw, entry);
+  const zipped = await aes(key, V.data);
+  const txt = await new Response(new Blob([zipped]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  return JSON.parse(txt);
+}
+async function login(lg, pw) {
+  const V = await vault(), id = await uidOf(V, lg), e = V.users[id];
+  if (!e) throw 0;
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveBits"]);
+  const wrap = await crypto.subtle.deriveBits({name: "PBKDF2", hash: "SHA-256", salt: ub64(e.salt), iterations: V.kdf.iter}, base, 256);
+  const h = await openVault(V, wrap, e);
+  try { sessionStorage.setItem("adm", JSON.stringify({id, salt: e.salt, wrap: b64(wrap)})); } catch (_) {}
+  return h;
+}
+async function resume() {
+  let s; try { s = JSON.parse(sessionStorage.getItem("adm")); } catch (_) {}
+  if (!s) return null;
+  const V = await vault(), e = V.users[s.id];
+  if (!e || e.salt !== s.salt) { try { sessionStorage.removeItem("adm"); } catch (_) {} return null; }
+  return openVault(V, ub64(s.wrap), e);
+}
+$("#login").onsubmit = async ev => {
+  ev.preventDefault(); $("#err").textContent = "Проверяю…";
+  let h;
+  try { h = await login($("#lg").value, $("#pw").value); }
+  catch (_) { $("#err").textContent = "Неверный логин или пароль"; return; }
+  start(h);
+};
+$("#logout").onclick = ev => { ev.preventDefault(); try { sessionStorage.removeItem("adm"); } catch (_) {} location.reload(); };
+
+async function start(h) {
+  $("#login").style.display = "none"; $("#app").style.display = "block";
   const nc = "?" + Date.now();
-  const [h, b, p] = await Promise.all([
-    fetch("/data/stats/history.json" + nc).then(r => r.json()),
-    fetch("/data/books.js" + nc).then(r => r.text()),
+  const [b, p] = await Promise.all([fetch("/data/books.js" + nc).then(r => r.text()),
     fetch("/data/posts.json" + nc).then(r => r.json()).catch(() => ({posts: []}))]);
   H = h; P = p.posts || [];
   B = JSON.parse(b.slice(b.indexOf("=") + 1).trim().replace(/;$/, "")).books;
@@ -83,6 +153,8 @@ async function load() {
   $("#upd").textContent = "Обновлено: " + new Date(H.updated).toLocaleString("ru-RU") + " · дней в истории: " + Object.keys(H.days).length;
   render();
 }
+
+// ---------- расчёты ----------
 function days() { return Object.keys(H.days).sort(); }
 function snap(back) {
   const ds = days(), last = ds[ds.length - 1];
@@ -93,54 +165,73 @@ function snap(back) {
 }
 function delta(id, from, to) {
   const a = H.days[to].books[id] || [], b = from ? (H.days[from].books[id] || []) : [];
-  return Array.from({length: F}, (_, i) => a[i] == null ? null : Math.max(0, a[i] - (from ? (b[i] ?? a[i]) : 0)));
+  return Array.from({length: F}, (_, i) => a[i] == null ? null : !from ? a[i] : b[i] == null ? null : Math.max(0, a[i] - b[i]));
+}
+const sumOf = (d, idx) => idx.reduce((s, i) => s + (d[i] || 0), 0);
+function wikiSum(from, to) {
+  const out = {};
+  for (const [site, dd] of Object.entries(H.wiki_daily || {}))
+    out[site] = Object.entries(dd).filter(([d]) => (!from || d > from) && d <= to).reduce((s, [, v]) => s + v, 0);
+  return out;
 }
 function render() {
   const {from, to, partial} = snap(period);
   const single = period && from === to;
   const eff = (period && !single) ? from : null;
   $("#range").textContent = !period ? "Накопленные значения за всё время." :
-    single ? `Пока есть только снимок за ${to}: прирост появится после следующих сборов, ниже — значения за всё время.` :
+    single ? `Пока есть только снимок за ${to}: прирост по книгам появится после следующих сборов, ниже — значения за всё время (кроме Wikimedia: там настоящие дневные данные).` :
     `Прирост с ${from} по ${to}` + (partial ? " (данных за весь период ещё нет — считаю с первого снимка)." : ".");
   const lang = $("#lang").value, q = $("#q").value.toLowerCase();
   const rows = B.filter(b => (!lang || b.lang === lang) && (!q || b.title.toLowerCase().includes(q)))
-    .map(b => { const d = delta(b.id, eff, to); return {b, d, tot: d.reduce((s, x) => s + (x || 0), 0)}; });
+    .map(b => { const d = delta(b.id, eff, to); return {b, d, tot: sumOf(d, TOTAL)}; });
   const sum = i => rows.reduce((s, r) => s + (r.d[i] || 0), 0);
   const soc = H.days[to].social || {}, sf = eff ? (H.days[eff].social || {}) : {};
   const sd = k => (eff && soc[k] != null && sf[k] != null) ? ` <i>${soc[k] - sf[k] >= 0 ? "+" : ""}${soc[k] - sf[k]}</i>` : "";
+  // Wikimedia отдаёт настоящие дневные данные: за период считаем по дням, а не по снимкам
+  let wFrom = null;
+  if (period) { const t = new Date(to + "T00:00:00Z"); t.setUTCDate(t.getUTCDate() - period); wFrom = t.toISOString().slice(0, 10); }
+  const ws = wikiSum(wFrom, to), wTot = Object.values(ws).reduce((a, b) => a + b, 0);
   $("#tiles").innerHTML =
-    [["Просмотры книг", sum(0) + sum(2) + sum(3)], ["Скачивания", sum(1) + sum(4)], ["Zenodo", sum(0) + sum(1)],
-     ["Internet Archive", sum(2)], ["Figshare", sum(3) + sum(4)]]
+    [["Просмотры книг", VIEWS.reduce((s, i) => s + sum(i), 0)], ["Скачивания книг", DLS.reduce((s, i) => s + sum(i), 0)],
+     ["Zenodo · уник. просмотры", sum(5)], ["Zenodo · уник. скачивания", sum(6)], ["Internet Archive · просмотры", sum(2)],
+     ["Figshare · просм. + скач.", sum(3) + sum(4)], ["OSF · скачивания", sum(7)], ["Open Library · читатели", sum(8)],
+     ["Цитирования (OpenAlex)", sum(9)], ["Wikimedia · просмотры" + (period ? "" : " с 01.08.2026"), wTot]]
       .map(([n, v]) => `<div class="tile"><b>${fmt(v)}</b><span>${n}</span></div>`).join("") +
     [["Telegram", "telegram"], ["Bluesky", "bluesky"], ["Mastodon", "mastodon"]]
       .map(([n, k]) => `<div class="tile"><b>${fmt(soc[k])}${sd(k)}</b><span>${n} · подписчики</span></div>`).join("");
   rows.sort((x, y) => {
-    const a = sortCol === 5 ? x.tot : (x.d[sortCol] ?? -1), b = sortCol === 5 ? y.tot : (y.d[sortCol] ?? -1);
+    const a = sortCol === TOT ? x.tot : (x.d[sortCol] ?? -1), b = sortCol === TOT ? y.tot : (y.d[sortCol] ?? -1);
     return (a - b) * sortDir || x.b.title.localeCompare(y.b.title);
   });
-  $("#tbl thead").innerHTML = "<tr><th>Книга (" + rows.length + ")</th>" + [...COLS, "Всего"]
+  $("#tbl thead").innerHTML = "<tr><th>Книга (" + rows.length + ")</th>" + [...COLS, "Просм. + скач."]
     .map((h, i) => `<th data-c="${i}">${h}${i === sortCol ? (sortDir < 0 ? " ↓" : " ↑") : ""}</th>`).join("") + "</tr>";
   $("#tbl tbody").innerHTML = rows.map(r => `<tr><td><span class="lang">${r.b.lang}</span><a href="${esc(r.b.url || "#")}" target="_blank">${esc(r.b.title.slice(0, 110))}</a></td>${r.d.map(x => `<td class="num">${fmt(x)}</td>`).join("")}<td class="num"><b>${fmt(r.tot)}</b></td></tr>`).join("");
   document.querySelectorAll("#tbl th[data-c]").forEach(th => th.onclick = () => {
     const c = +th.dataset.c; sortDir = sortCol === c ? -sortDir : -1; sortCol = c; render(); });
-  chart(rows.map(r => r.b.id));
-  posts(); visits();
-}
-function chart(ids) {
-  const ds = days(), pts = [];
+  const ids = rows.map(r => r.b.id), ds = days(), pts = [];
   for (let i = 1; i < ds.length; i++) {
     let v = 0;
     for (const id of ids) {
       const a = H.days[ds[i]].books[id] || [], b = H.days[ds[i - 1]].books[id] || [];
-      for (let k = 0; k < F; k++) if (a[k] != null && b[k] != null) v += Math.max(0, a[k] - b[k]);
+      for (const k of TOTAL) if (a[k] != null && b[k] != null) v += Math.max(0, a[k] - b[k]);
     }
     pts.push([ds[i], v]);
   }
-  const show = pts.slice(-(period && period <= 30 ? Math.max(period, 14) : 120));
-  const el = $("#chart"), tip = $("#tip");
+  const span = period && period <= 30 ? Math.max(period, 14) : period ? period : 400;
+  bars($("#chart"), pts.slice(-span), "График появится после второго дня сбора данных");
+  const wd = {};
+  for (const dd of Object.values(H.wiki_daily || {})) for (const [d, v] of Object.entries(dd)) wd[d] = (wd[d] || 0) + v;
+  const wpts = Object.keys(wd).sort().filter(d => d <= to).map(d => [d, wd[d]]);
+  bars($("#wchart"), wpts.slice(-Math.max(span, 30)), "Просмотров пока нет");
+  $("#wnote").textContent = "Официальная статистика Wikimedia (только люди, без ботов). За выбранный период: " +
+    (Object.entries(ws).map(([k, v]) => `${WIKI[k] || k} — ${fmt(v)}`).join(", ") || "нет данных") + ".";
+  posts(); visits();
+}
+function bars(el, show, empty) {
+  const tip = el.querySelector(".tip");
   el.querySelector("svg")?.remove();
   if (!show.length) {
-    el.insertAdjacentHTML("afterbegin", `<svg viewBox="0 0 600 200"><text x="300" y="100" text-anchor="middle" fill="var(--muted)" font-size="14">График появится после второго дня сбора данных</text></svg>`);
+    el.insertAdjacentHTML("afterbegin", `<svg viewBox="0 0 600 200"><text x="300" y="100" text-anchor="middle" fill="var(--muted)" font-size="14">${empty}</text></svg>`);
     return;
   }
   const W = 900, Hh = 200, pad = 40, max = Math.max(1, ...show.map(p => p[1])), bw = (W - pad) / show.length;
@@ -150,13 +241,13 @@ function chart(ids) {
   const step = Math.ceil(show.length / 10);
   show.forEach(([d, v], i) => {
     const h = v / max * (Hh - 10), x = pad + i * bw + 1;
-    s += `<rect x="${x}" y="${Hh - h}" width="${Math.max(2, bw - 2)}" height="${h}" rx="3" fill="var(--bar)"/><rect data-i="${i}" x="${pad + i * bw}" y="0" width="${bw}" height="${Hh}" fill="transparent"/>`;
+    s += `<rect x="${x}" y="${Hh - h}" width="${Math.max(1, bw - 2)}" height="${h}" rx="${bw > 8 ? 3 : 1}" fill="var(--bar)"/><rect data-i="${i}" x="${pad + i * bw}" y="0" width="${bw}" height="${Hh}" fill="transparent"/>`;
     if (i % step === 0) s += `<text x="${x + bw / 2}" y="${Hh + 16}" text-anchor="middle" font-size="11" fill="var(--muted)">${d.slice(5)}</text>`;
   });
   el.insertAdjacentHTML("afterbegin", s + "</svg>");
   const svg = el.querySelector("svg");
   svg.onmousemove = e => { const i = e.target.dataset?.i; if (i == null) { tip.style.display = "none"; return; }
-    tip.textContent = `${show[i][0]}: +${fmt(show[i][1])}`; tip.style.display = "block";
+    tip.textContent = `${show[i][0]}: ${fmt(show[i][1])}`; tip.style.display = "block";
     const r = el.getBoundingClientRect(); tip.style.left = Math.min(e.clientX - r.left + 10, r.width - 120) + "px"; tip.style.top = (e.clientY - r.top - 32) + "px"; };
   svg.onmouseleave = () => tip.style.display = "none";
 }
@@ -177,7 +268,7 @@ document.querySelectorAll("#period button").forEach(b => b.onclick = () => {
   document.querySelectorAll("#period button").forEach(x => x.classList.remove("on"));
   b.classList.add("on"); period = +b.dataset.d; render(); });
 $("#lang").onchange = render; $("#q").oninput = render;
-load().catch(e => $("#upd").textContent = "Ошибка загрузки: " + e);
+resume().then(h => h && start(h)).catch(() => {});
 </script>
 </body>
 </html>
