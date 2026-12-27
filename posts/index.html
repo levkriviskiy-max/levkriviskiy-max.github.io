@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Posts — Lev Krivitsky</title>
+<meta name="description" content="News and posts about the books of Lev Krivitsky from Telegram, Bluesky and Mastodon.">
+<meta name="author" content="Lev Krivitsky">
+<link rel="canonical" href="https://levkriviskiy-max.github.io/posts/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lev Krivitsky">
+<meta property="og:title" content="Posts — Lev Krivitsky">
+<meta property="og:description" content="News and posts about the books of Lev Krivitsky from Telegram, Bluesky and Mastodon.">
+<meta property="og:url" content="https://levkriviskiy-max.github.io/posts/">
+<meta property="og:image" content="https://levkriviskiy-max.github.io/og/default.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07080b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2307080b'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' fill='%23e7c27d' text-anchor='middle' font-style='italic'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Frank+Ruhl+Libre:wght@400;500&family=Heebo:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/page.css">
+
+</head>
+<body class="pg">
+<header class="pg-nav">
+  <a class="pg-nav__logo" href="/?lang=en">L.&nbsp;<em>Krivitsky</em></a>
+  <nav class="pg-nav__links"><a href="/en/">All books</a><a href="/author/">About the author</a><a href="/posts/">Posts</a>
+  <a href="https://t.me/krivitsky_books" target="_blank" rel="noopener">Telegram ↗</a></nav>
+</header>
+<main class="pg-main">
+<section class="pg-index"><p class="kicker">News</p><h1 class="pg-book__title">Posts</h1><div class="pg-chips"><a href="https://t.me/krivitsky_books" target="_blank" rel="noopener me">Telegram ↗</a><a href="https://bsky.app/profile/levkrivickiy.bsky.social" target="_blank" rel="noopener me">Bluesky ↗</a><a href="https://mastodon.social/@LevKrivickiy" target="_blank" rel="noopener me">Mastodon ↗</a><a href="https://levkrivickiy.wordpress.com" target="_blank" rel="noopener me">WordPress ↗</a><a href="https://openlibrary.org/authors/OL17161100A" target="_blank" rel="noopener me">Open Library ↗</a></div><div id="feed"><p>Loading…</p></div></section><script>
+(async () => {
+  const box = document.getElementById("feed");
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const link = s => esc(s).replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+  try {
+    const data = await fetch("/data/posts.json?" + Date.now()).then(r => r.json());
+    const groups = new Map();
+    for (const p of data.posts) {
+      const key = (p.text || "").split("\n")[0].trim().toLowerCase().slice(0, 80) + "|" + (p.date || "").slice(0, 10);
+      if (!groups.has(key)) groups.set(key, {main: p, links: []});
+      const g = groups.get(key);
+      g.links.push(p);
+      if (!g.main.img && p.img) g.main = Object.assign({}, g.main, {img: p.img});
+    }
+    const name = {telegram: "Telegram", bluesky: "Bluesky", mastodon: "Mastodon"};
+    box.innerHTML = [...groups.values()].slice(0, 60).map(({main, links}) => `<article class="pg-post">
+      ${main.img ? `<img src="${esc(main.img)}" alt="" loading="lazy">` : ""}
+      <div><time>${new Date(main.date).toLocaleDateString(undefined, {year: "numeric", month: "long", day: "numeric"})}</time>
+      <p>${link(main.text).replace(/\n/g, "<br>")}</p>
+      <div class="pg-chips">${links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${name[l.src] || l.src} ↗</a>`).join("")}</div></div>
+    </article>`).join("") || "<p>No posts yet.</p>";
+  } catch (e) { box.innerHTML = "<p>Posts are temporarily unavailable.</p>"; }
+})();
+</script>
+<style>.pg-post{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.pg-post img{width:120px;height:auto;align-self:flex-start;border-radius:4px;flex:none}
+.pg-post time{opacity:.6;font-size:.9em}.pg-post p{margin:.4em 0 .8em;line-height:1.55;overflow-wrap:anywhere}
+@media(max-width:560px){.pg-post{flex-direction:column}.pg-post img{width:96px}}</style>
+</main>
+<footer class="pg-foot">
+  <nav class="pg-foot__langs"><a href="/en/" lang="en">English</a><a href="/de/" lang="de">Deutsch</a><a href="/fr/" lang="fr">Français</a><a href="/es/" lang="es">Español</a><a href="/it/" lang="it">Italiano</a><a href="/he/" lang="he">עברית</a></nav>
+  <p>Open access · CC BY 4.0 · <a href="/author/">Lev Krivitsky</a> ·
+  <a href="https://t.me/krivitsky_books" target="_blank" rel="noopener me">Telegram</a> · <a href="https://bsky.app/profile/levkrivickiy.bsky.social" target="_blank" rel="noopener me">Bluesky</a> · <a href="https://mastodon.social/@LevKrivickiy" target="_blank" rel="noopener me">Mastodon</a> · <a href="https://levkrivickiy.wordpress.com" target="_blank" rel="noopener me">WordPress</a> · <a href="https://openlibrary.org/authors/OL17161100A" target="_blank" rel="noopener me">Open Library</a></p>
+</footer>
+</body>
+</html>

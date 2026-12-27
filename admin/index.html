@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Статистика книг</title>
+<style>
+:root{--bg:#f7f6f3;--card:#fff;--ink:#1c1b19;--ink2:#5c5a55;--muted:#8a877f;--line:#e4e1da;--bar:#2f6fd0;--acc:#2f6fd0}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#151513;--card:#1f1e1b;--ink:#eeece6;--ink2:#b5b2aa;--muted:#85827a;--line:#34322e;--bar:#6ea2ee;--acc:#8ab4f2}}
+:root[data-theme=dark]{--bg:#151513;--card:#1f1e1b;--ink:#eeece6;--ink2:#b5b2aa;--muted:#85827a;--line:#34322e;--bar:#6ea2ee;--acc:#8ab4f2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:32px 0 12px}.sub{color:var(--muted);font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 6px}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:none;color:var(--ink2);padding:7px 14px;font:inherit;cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff}
+select,input{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-top:12px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.tile b{display:block;font-size:26px;font-variant-numeric:tabular-nums}.tile span{color:var(--ink2);font-size:13px}
+.tile i{font-style:normal;color:var(--muted);font-size:13px;font-weight:400}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{color:var(--ink2);font-weight:600;cursor:pointer;user-select:none;background:var(--card)}
+td:first-child,th:first-child{text-align:left;white-space:normal;min-width:260px}td.num{font-variant-numeric:tabular-nums}
+.lang{display:inline-block;font-size:11px;color:var(--ink2);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:6px;text-transform:uppercase}
+#chart{position:relative;height:230px}#chart svg{width:100%;height:100%}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:6px;font-size:12px;display:none;white-space:nowrap}
+.note{color:var(--muted);font-size:13px;margin-top:8px}
+.post{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.post:last-child{border:0}
+.post .src{width:84px;flex:none;color:var(--ink2);font-size:12px}.post .t{flex:1;font-size:13.5px;min-width:0}.post .m{color:var(--ink2);font-size:12px;text-align:right;white-space:nowrap}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<main>
+<h1>Статистика книг</h1>
+<div class="sub" id="upd">загрузка…</div>
+
+<div class="bar">
+ <div class="seg" id="period">
+  <button data-d="1">Сегодня</button><button data-d="7" class="on">7 дней</button><button data-d="30">30 дней</button><button data-d="365">Год</button><button data-d="0">Всё время</button>
+ </div>
+ <select id="lang"><option value="">Все языки</option></select>
+ <input id="q" placeholder="Поиск книги…">
+</div>
+<div class="note" id="range"></div>
+
+<div class="tiles" id="tiles"></div>
+
+<h2>Прирост просмотров и скачиваний по дням</h2>
+<div class="card"><div id="chart"><div id="tip"></div></div>
+<div class="note">Все площадки вместе (Zenodo, Internet Archive, Figshare). Счётчики снимаются каждые 6 часов; столбик — прирост за день.</div></div>
+
+<h2>Посещения сайта</h2>
+<div class="card" id="visits"></div>
+
+<h2>По книгам</h2>
+<div class="card"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+
+<h2>Посты в соцсетях</h2>
+<div class="card" id="posts"></div>
+</main>
+<script>
+const F = 5;
+const COLS = ["Zenodo · просм.", "Zenodo · скач.", "Archive · просм.", "Figshare · просм.", "Figshare · скач."];
+const fmt = n => n == null ? "—" : n.toLocaleString("ru-RU");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $ = s => document.querySelector(s);
+let H, B, P, period = 7, sortCol = 5, sortDir = -1;
+
+async function load() {
+  const nc = "?" + Date.now();
+  const [h, b, p] = await Promise.all([
+    fetch("/data/stats/history.json" + nc).then(r => r.json()),
+    fetch("/data/books.js" + nc).then(r => r.text()),
+    fetch("/data/posts.json" + nc).then(r => r.json()).catch(() => ({posts: []}))]);
+  H = h; P = p.posts || [];
+  B = JSON.parse(b.slice(b.indexOf("=") + 1).trim().replace(/;$/, "")).books;
+  [...new Set(B.map(x => x.lang))].forEach(l => $("#lang").insertAdjacentHTML("beforeend", `<option>${l}</option>`));
+  $("#upd").textContent = "Обновлено: " + new Date(H.updated).toLocaleString("ru-RU") + " · дней в истории: " + Object.keys(H.days).length;
+  render();
+}
+function days() { return Object.keys(H.days).sort(); }
+function snap(back) {
+  const ds = days(), last = ds[ds.length - 1];
+  if (!back) return {from: null, to: last};
+  const t = new Date(last + "T00:00:00Z"); t.setUTCDate(t.getUTCDate() - back);
+  const lim = t.toISOString().slice(0, 10), from = ds.filter(d => d <= lim).pop();
+  return {from: from || ds[0], to: last, partial: !from};
+}
+function delta(id, from, to) {
+  const a = H.days[to].books[id] || [], b = from ? (H.days[from].books[id] || []) : [];
+  return Array.from({length: F}, (_, i) => a[i] == null ? null : Math.max(0, a[i] - (from ? (b[i] ?? a[i]) : 0)));
+}
+function render() {
+  const {from, to, partial} = snap(period);
+  const single = period && from === to;
+  const eff = (period && !single) ? from : null;
+  $("#range").textContent = !period ? "Накопленные значения за всё время." :
+    single ? `Пока есть только снимок за ${to}: прирост появится после следующих сборов, ниже — значения за всё время.` :
+    `Прирост с ${from} по ${to}` + (partial ? " (данных за весь период ещё нет — считаю с первого снимка)." : ".");
+  const lang = $("#lang").value, q = $("#q").value.toLowerCase();
+  const rows = B.filter(b => (!lang || b.lang === lang) && (!q || b.title.toLowerCase().includes(q)))
+    .map(b => { const d = delta(b.id, eff, to); return {b, d, tot: d.reduce((s, x) => s + (x || 0), 0)}; });
+  const sum = i => rows.reduce((s, r) => s + (r.d[i] || 0), 0);
+  const soc = H.days[to].social || {}, sf = eff ? (H.days[eff].social || {}) : {};
+  const sd = k => (eff && soc[k] != null && sf[k] != null) ? ` <i>${soc[k] - sf[k] >= 0 ? "+" : ""}${soc[k] - sf[k]}</i>` : "";
+  $("#tiles").innerHTML =
+    [["Просмотры книг", sum(0) + sum(2) + sum(3)], ["Скачивания", sum(1) + sum(4)], ["Zenodo", sum(0) + sum(1)],
+     ["Internet Archive", sum(2)], ["Figshare", sum(3) + sum(4)]]
+      .map(([n, v]) => `<div class="tile"><b>${fmt(v)}</b><span>${n}</span></div>`).join("") +
+    [["Telegram", "telegram"], ["Bluesky", "bluesky"], ["Mastodon", "mastodon"]]
+      .map(([n, k]) => `<div class="tile"><b>${fmt(soc[k])}${sd(k)}</b><span>${n} · подписчики</span></div>`).join("");
+  rows.sort((x, y) => {
+    const a = sortCol === 5 ? x.tot : (x.d[sortCol] ?? -1), b = sortCol === 5 ? y.tot : (y.d[sortCol] ?? -1);
+    return (a - b) * sortDir || x.b.title.localeCompare(y.b.title);
+  });
+  $("#tbl thead").innerHTML = "<tr><th>Книга (" + rows.length + ")</th>" + [...COLS, "Всего"]
+    .map((h, i) => `<th data-c="${i}">${h}${i === sortCol ? (sortDir < 0 ? " ↓" : " ↑") : ""}</th>`).join("") + "</tr>";
+  $("#tbl tbody").innerHTML = rows.map(r => `<tr><td><span class="lang">${r.b.lang}</span><a href="${esc(r.b.url || "#")}" target="_blank">${esc(r.b.title.slice(0, 110))}</a></td>${r.d.map(x => `<td class="num">${fmt(x)}</td>`).join("")}<td class="num"><b>${fmt(r.tot)}</b></td></tr>`).join("");
+  document.querySelectorAll("#tbl th[data-c]").forEach(th => th.onclick = () => {
+    const c = +th.dataset.c; sortDir = sortCol === c ? -sortDir : -1; sortCol = c; render(); });
+  chart(rows.map(r => r.b.id));
+  posts(); visits();
+}
+function chart(ids) {
+  const ds = days(), pts = [];
+  for (let i = 1; i < ds.length; i++) {
+    let v = 0;
+    for (const id of ids) {
+      const a = H.days[ds[i]].books[id] || [], b = H.days[ds[i - 1]].books[id] || [];
+      for (let k = 0; k < F; k++) if (a[k] != null && b[k] != null) v += Math.max(0, a[k] - b[k]);
+    }
+    pts.push([ds[i], v]);
+  }
+  const show = pts.slice(-(period && period <= 30 ? Math.max(period, 14) : 120));
+  const el = $("#chart"), tip = $("#tip");
+  el.querySelector("svg")?.remove();
+  if (!show.length) {
+    el.insertAdjacentHTML("afterbegin", `<svg viewBox="0 0 600 200"><text x="300" y="100" text-anchor="middle" fill="var(--muted)" font-size="14">График появится после второго дня сбора данных</text></svg>`);
+    return;
+  }
+  const W = 900, Hh = 200, pad = 40, max = Math.max(1, ...show.map(p => p[1])), bw = (W - pad) / show.length;
+  let s = `<svg viewBox="0 0 ${W} ${Hh + 22}" preserveAspectRatio="none">`;
+  [0, .5, 1].forEach(f => { const y = Hh - f * (Hh - 10);
+    s += `<line x1="${pad}" x2="${W}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${pad - 6}" y="${y + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${Math.round(max * f)}</text>`; });
+  const step = Math.ceil(show.length / 10);
+  show.forEach(([d, v], i) => {
+    const h = v / max * (Hh - 10), x = pad + i * bw + 1;
+    s += `<rect x="${x}" y="${Hh - h}" width="${Math.max(2, bw - 2)}" height="${h}" rx="3" fill="var(--bar)"/><rect data-i="${i}" x="${pad + i * bw}" y="0" width="${bw}" height="${Hh}" fill="transparent"/>`;
+    if (i % step === 0) s += `<text x="${x + bw / 2}" y="${Hh + 16}" text-anchor="middle" font-size="11" fill="var(--muted)">${d.slice(5)}</text>`;
+  });
+  el.insertAdjacentHTML("afterbegin", s + "</svg>");
+  const svg = el.querySelector("svg");
+  svg.onmousemove = e => { const i = e.target.dataset?.i; if (i == null) { tip.style.display = "none"; return; }
+    tip.textContent = `${show[i][0]}: +${fmt(show[i][1])}`; tip.style.display = "block";
+    const r = el.getBoundingClientRect(); tip.style.left = Math.min(e.clientX - r.left + 10, r.width - 120) + "px"; tip.style.top = (e.clientY - r.top - 32) + "px"; };
+  svg.onmouseleave = () => tip.style.display = "none";
+}
+function posts() {
+  $("#posts").innerHTML = P.slice(0, 40).map(p => {
+    const m = p.src === "telegram" ? `${fmt(p.views)} просм.` : `♥ ${p.likes || 0} · ↻ ${p.reposts || 0}`;
+    return `<div class="post"><div class="src">${p.src}<br>${esc((p.date || "").slice(0, 10))}</div><div class="t"><a href="${esc(p.url)}" target="_blank">${esc((p.text || "").split("\n")[0].slice(0, 140) || "(без текста)")}</a></div><div class="m">${m}</div></div>`;
+  }).join("") || "Нет данных";
+}
+function visits() {
+  const v = H.days[snap(0).to].visits;
+  $("#visits").innerHTML = v ? `<div class="tiles" style="margin:0">${[["Сегодня", v.today], ["7 дней", v.week], ["30 дней", v.month], ["Всего", v.total]]
+      .map(([n, x]) => `<div class="tile"><b>${fmt(x)}</b><span>${n} · посетители</span></div>`).join("")}</div>` +
+      (v.pages ? `<table style="margin-top:12px"><tr><th>Страница (30 дней)</th><th>Посещения</th></tr>${v.pages.map(p => `<tr><td>${esc(p[0])}</td><td class="num">${fmt(p[1])}</td></tr>`).join("")}</table>` : "")
+    : `<div class="note">Счётчик посетителей ещё не подключён: GitHub Pages сам посещения не считает. Нужен бесплатный счётчик GoatCounter (без cookies) — после регистрации он подключится и данные появятся здесь.</div>`;
+}
+document.querySelectorAll("#period button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#period button").forEach(x => x.classList.remove("on"));
+  b.classList.add("on"); period = +b.dataset.d; render(); });
+$("#lang").onchange = render; $("#q").oninput = render;
+load().catch(e => $("#upd").textContent = "Ошибка загрузки: " + e);
+</script>
+</body>
+</html>

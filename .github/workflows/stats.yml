@@ -1,0 +1,32 @@
+name: stats
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # каждые 6 часов
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: stats
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python .github/scripts/collect.py
+        env:
+          GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+      - name: commit
+        run: |
+          git config user.name "krivitsky-stats"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/stats data/posts.json
+          git diff --cached --quiet || (git commit -m "stats $(date -u +%F' '%H:%M)" && git pull --rebase -q && git push)
