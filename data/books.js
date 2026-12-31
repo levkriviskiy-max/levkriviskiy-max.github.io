@@ -153,7 +153,8 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22877234",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v01-en",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_One_Universal_Evolutionism_as_a_System/34003443",
-    "osf": "https://osf.io/8awve/"
+    "osf": "https://osf.io/8awve/",
+    "philarchive": "https://philarchive.org/rec/KRIUET"
    },
    "url": "/en/universal-evolutionism/volume-1/"
   },
@@ -172,7 +173,8 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22877515",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v10-en",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Ten_Prospects_for_the_Development_of_Biological_Evolutionism/34003446",
-    "osf": "https://osf.io/8awve/"
+    "osf": "https://osf.io/8awve/",
+    "philarchive": "https://philarchive.org/rec/KRIUET-7"
    },
    "url": "/en/universal-evolutionism/volume-10/"
   },
@@ -208,7 +210,8 @@ window.LIBRARY = {
     "wordpress": "https://levkrivickiy.wordpress.com/2026/10/05/universal-evolutionism-the-history-of-nature-and-the-general-theory-of-evolution-volume-3/",
     "zenodo": "https://doi.org/10.5281/zenodo.22877305",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Three_The_Geological_and_Biological_History_of_the_Earth/34003452",
-    "osf": "https://osf.io/8awve/"
+    "osf": "https://osf.io/8awve/",
+    "philarchive": "https://philarchive.org/rec/KRIUEH"
    },
    "url": "/en/universal-evolutionism/volume-3/"
   },
@@ -226,7 +229,8 @@ window.LIBRARY = {
     "wordpress": "https://levkrivickiy.wordpress.com/2026/10/05/universal-evolutionism-the-history-of-nature-and-the-general-theory-of-evolution-volume-4/",
     "zenodo": "https://doi.org/10.5281/zenodo.22877335",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Four_The_Origin_and_Evolution_of_Man/34003455",
-    "osf": "https://osf.io/8awve/"
+    "osf": "https://osf.io/8awve/",
+    "philarchive": "https://philarchive.org/rec/KRIUEH-2"
    },
    "url": "/en/universal-evolutionism/volume-4/"
   },
@@ -244,7 +248,8 @@ window.LIBRARY = {
     "wordpress": "https://levkrivickiy.wordpress.com/2026/10/05/universal-evolutionism-the-history-of-nature-and-the-general-theory-of-evolution-volume-5/",
     "zenodo": "https://doi.org/10.5281/zenodo.22877357",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Five_Evolutionary_Theory_as_a_Scientific_and_Philosophical_Theory_and_Methodology_of_Evolutionary_Research_Philosophical_and_General_Evolutionism/34003458",
-    "osf": "https://osf.io/8awve/"
+    "osf": "https://osf.io/8awve/",
+    "philarchive": "https://philarchive.org/rec/KRIUET-3"
    },
    "url": "/en/universal-evolutionism/volume-5/"
   },
@@ -262,7 +267,8 @@ window.LIBRARY = {
     "wordpress": "https://levkrivickiy.wordpress.com/2026/10/05/universal-evolutionism-the-history-of-nature-and-the-general-theory-of-evolution-volume-6/",
     "zenodo": "https://doi.org/10.5281/zenodo.22877391",
     "figshare": "https://figshare.com/articles/book/Universal_Evolutionism_The_History_of_Nature_and_the_General_Theory_of_Evolution_Volume_Six_Classical_Evolutionism_in_Biology/34003461",
-    "osf": "https://osf.io/8awve/"
+    "osf": "https://osf.io/8awve/",
+    "philarchive": "https://philarchive.org/rec/KRIUET-4"
    },
    "url": "/en/universal-evolutionism/volume-6/"
   },
@@ -829,7 +835,8 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977164",
     "archive": "https://archive.org/details/krivitsky-religion-of-communism-it",
     "figshare": "https://figshare.com/articles/book/Il_comunismo_come_religione/34003302",
-    "osf": "https://osf.io/u7pg9/"
+    "osf": "https://osf.io/u7pg9/",
+    "academia": "https://www.academia.edu/175783130/Storia_della_religione_del_comunismo"
    },
    "url": "/it/religion-of-communism/"
   },
@@ -1570,7 +1577,8 @@ window.LIBRARY = {
     "zenodo": "https://doi.org/10.5281/zenodo.22977291",
     "archive": "https://archive.org/details/krivitsky-universal-evolutionism-v05-fr",
     "figshare": "https://figshare.com/articles/book/L_volutionnisme_universel_Histoire_de_la_nature_et_th_orie_g_n_rale_de_l_volution_Tome_5_L_volutionnisme_en_tant_que_th_orie_scientifique_et_philosophique_et_m_thodologie_de_la_recherche_volutionnaire_l_volutionnisme_philosophique_et_g_n_ra/34003413",
-    "osf": "https://osf.io/8awve/"
+    "osf": "https://osf.io/8awve/",
+    "philarchive": "https://philpapers.org/rec/KRILUH-5"
    },
    "url": "/fr/universal-evolutionism/volume-5/"
   },
@@ -1662,7 +1670,8 @@ window.LIBRARY = {
    "file": null,
    "links": {
     "zenodo": "https://doi.org/10.5281/zenodo.25158824",
-    "archive": "https://archive.org/details/krivitsky-history-of-ancient-philosophy-en"
+    "archive": "https://archive.org/details/krivitsky-history-of-ancient-philosophy-en",
+    "philarchive": "https://philarchive.org/rec/LEVAHO-9"
    },
    "url": "/en/history-of-ancient-philosophy/"
   },
@@ -1678,7 +1687,8 @@ window.LIBRARY = {
    "file": null,
    "links": {
     "zenodo": "https://doi.org/10.5281/zenodo.25158926",
-    "archive": "https://archive.org/details/krivitsky-history-of-ancient-philosophy-de"
+    "archive": "https://archive.org/details/krivitsky-history-of-ancient-philosophy-de",
+    "philarchive": "https://philarchive.org/rec/LEVGDA-3"
    },
    "url": "/de/history-of-ancient-philosophy/"
   },
@@ -1757,7 +1767,8 @@ window.LIBRARY = {
    "file": null,
    "links": {
     "zenodo": "https://doi.org/10.5281/zenodo.25569516",
-    "archive": "https://archive.org/details/krivitsky-knowledge-and-reality-en"
+    "archive": "https://archive.org/details/krivitsky-knowledge-and-reality-en",
+    "philarchive": "https://philarchive.org/rec/LEVTPO-64"
    },
    "url": "/en/knowledge-and-reality/"
   },
@@ -1773,7 +1784,8 @@ window.LIBRARY = {
    "file": null,
    "links": {
     "zenodo": "https://doi.org/10.5281/zenodo.25569522",
-    "archive": "https://archive.org/details/krivitsky-knowledge-and-reality-fr"
+    "archive": "https://archive.org/details/krivitsky-knowledge-and-reality-fr",
+    "philarchive": "https://philarchive.org/rec/LEVLPD-17"
    },
    "url": "/fr/knowledge-and-reality/"
   },
