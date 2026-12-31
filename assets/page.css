@@ -19,6 +19,8 @@
 .pg-book__title { font: 400 clamp(34px, 5vw, 64px)/1.05 var(--serif); margin: 12px 0 14px; }
 .pg-book__title + .pg-book__free, .pg-book__free { color: var(--gold); font-size: 13px; letter-spacing: .08em; margin: 0 0 24px; }
 .pg-book__actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 32px; }
+.pg-tg { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; max-width: 68ch; margin: 0 0 32px; padding: 16px 20px; border: 1px solid var(--line); border-radius: 12px; }
+.pg-tg p { margin: 0; font-size: 16px; }
 .pg-book__desc { color: #d9d4ca; font-size: 17px; line-height: 1.75; max-width: 68ch; }
 .pg-book__desc p { margin: 0 0 1em; }
 .pg .kicker a { color: var(--gold); }
