@@ -6,9 +6,9 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Статистика книг</title>
 <style>
-:root{--bg:#f7f6f3;--card:#fff;--ink:#1c1b19;--ink2:#5c5a55;--muted:#8a877f;--line:#e4e1da;--bar:#2f6fd0;--acc:#2f6fd0}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#151513;--card:#1f1e1b;--ink:#eeece6;--ink2:#b5b2aa;--muted:#85827a;--line:#34322e;--bar:#6ea2ee;--acc:#8ab4f2}}
-:root[data-theme=dark]{--bg:#151513;--card:#1f1e1b;--ink:#eeece6;--ink2:#b5b2aa;--muted:#85827a;--line:#34322e;--bar:#6ea2ee;--acc:#8ab4f2}
+:root{--bg:#f7f6f3;--card:#fff;--ink:#1c1b19;--ink2:#5c5a55;--muted:#8a877f;--line:#e4e1da;--bar:#2f6fd0;--acc:#2f6fd0;--good:#1d7a34;--bad:#b3261e}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#151513;--card:#1f1e1b;--ink:#eeece6;--ink2:#b5b2aa;--muted:#85827a;--line:#34322e;--bar:#6ea2ee;--acc:#8ab4f2;--good:#6cc582;--bad:#f0918a}}
+:root[data-theme=dark]{--bg:#151513;--card:#1f1e1b;--ink:#eeece6;--ink2:#b5b2aa;--muted:#85827a;--line:#34322e;--bar:#6ea2ee;--acc:#8ab4f2;--good:#6cc582;--bad:#f0918a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
 main{max-width:1180px;margin:0 auto;padding:24px 16px 60px}
 h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:32px 0 12px}.sub{color:var(--muted);font-size:13px}
@@ -29,6 +29,11 @@ td:first-child,th:first-child{text-align:left;white-space:normal;min-width:260px
 
 .ch{position:relative;height:230px}.ch svg{width:100%;height:100%}
 .tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:6px;font-size:12px;display:none;white-space:nowrap}
+.up{color:var(--good);font-weight:600}.dn{color:var(--bad);font-weight:600}.zero{color:var(--muted)}
+#grow td:first-child,#grow th:first-child{min-width:210px}#grow th{cursor:default}#grow tr.sec td{color:var(--muted);font-size:12px;font-weight:600;padding-top:14px}#grow small{color:var(--muted);font-weight:400}
+#visits td:first-child,#visits th:first-child{min-width:0;overflow-wrap:anywhere}
+@media(max-width:640px){.card{padding:10px}#grow{font-size:13px}#grow th,#grow td{padding:7px 3px}#grow td:first-child,#grow th:first-child{min-width:0}#grow small{display:block;font-size:11px}#grow th{white-space:normal}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}.warn{color:var(--ink2);font-size:13px;margin-top:8px}
 .note{color:var(--muted);font-size:13px;margin-top:8px}
 .post{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.post:last-child{border:0}
 .post .src{width:84px;flex:none;color:var(--ink2);font-size:12px}.post .t{flex:1;font-size:13.5px;min-width:0}.post .m{color:var(--ink2);font-size:12px;text-align:right;white-space:nowrap}
@@ -52,6 +57,11 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 <h1>Статистика книг</h1>
 <div class="sub" id="upd">загрузка…</div>
 
+<h2>Прирост</h2>
+<div class="card"><table id="grow"></table>
+<div class="note" id="gnote"></div><div class="warn" id="stale"></div></div>
+
+<h2>Подробно за период</h2>
 <div class="bar">
  <div class="seg" id="period">
   <button data-d="1">Сегодня</button><button data-d="7" class="on">7 дней</button><button data-d="30">30 дней</button><button data-d="365">Год</button><button data-d="0">Всё время</button>
@@ -63,9 +73,12 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 
 <div class="tiles" id="tiles"></div>
 
+<h2>Подписчики по дням (Telegram, Bluesky и Mastodon вместе)</h2>
+<div class="card"><div id="fchart" class="ch"><div class="tip"></div></div></div>
+
 <h2>Прирост просмотров и скачиваний книг по дням</h2>
 <div class="card"><div id="chart" class="ch"><div class="tip"></div></div>
-<div class="note">Zenodo, Internet Archive, Figshare и OSF вместе. Площадки отдают только накопленные счётчики, поэтому прирост за день считается по снимкам (каждые 6 часов) — история копится с 27.12.2026.</div></div>
+<div class="note">Zenodo, Internet Archive, Figshare и OSF вместе. Figshare отдаёт настоящую разбивку по дням. Остальные — только накопленный итог, поэтому их прирост считается по снимкам (каждые 6 часов), история копится с 27.12.2026.</div></div>
 
 <h2>Просмотры страниц в Wikimedia по дням</h2>
 <div class="card"><div id="wchart" class="ch"><div class="tip"></div></div>
@@ -143,6 +156,7 @@ $("#login").onsubmit = async ev => {
 $("#logout").onclick = ev => { ev.preventDefault(); try { sessionStorage.removeItem("adm"); } catch (_) {} location.reload(); };
 
 async function start(h) {
+  try { localStorage.setItem("lk_nocount", "1"); } catch (_) {}   // свои заходы в статистику сайта не считаем
   $("#login").style.display = "none"; $("#app").style.display = "block";
   const nc = "?" + Date.now();
   const [b, p] = await Promise.all([fetch("/data/books.js" + nc).then(r => r.text()),
@@ -163,9 +177,16 @@ function snap(back) {
   const lim = t.toISOString().slice(0, 10), from = ds.filter(d => d <= lim).pop();
   return {from: from || ds[0], to: last, partial: !from};
 }
-function delta(id, from, to) {
+const back = (d, n) => { const t = new Date(d + "T00:00:00Z"); t.setUTCDate(t.getUTCDate() - n); return t.toISOString().slice(0, 10); };
+// Figshare: настоящие дневные данные (d > from и d <= to)
+const figSum = (id, k, from, to) => Object.entries(H.fig_daily?.[id]?.[k] || {}).reduce((s, [d, n]) => d > from && d <= to ? s + n : s, 0);
+function delta(id, from, to, figFrom = from) {
   const a = H.days[to].books[id] || [], b = from ? (H.days[from].books[id] || []) : [];
-  return Array.from({length: F}, (_, i) => a[i] == null ? null : !from ? a[i] : b[i] == null ? null : Math.max(0, a[i] - b[i]));
+  // раньше значения не было вовсе (книга или показатель появились позже) — весь счётчик и есть прирост
+  const r = Array.from({length: F}, (_, i) => a[i] == null ? null : !from ? a[i] : a[i] - (b[i] ?? 0));
+  if (from && H.fig_daily?.[id]?.views) r[3] = figSum(id, "views", figFrom, to);
+  if (from && H.fig_daily?.[id]?.downloads) r[4] = figSum(id, "downloads", figFrom, to);
+  return r;
 }
 const sumOf = (d, idx) => idx.reduce((s, i) => s + (d[i] || 0), 0);
 function wikiSum(from, to) {
@@ -174,16 +195,73 @@ function wikiSum(from, to) {
     out[site] = Object.entries(dd).filter(([d]) => (!from || d > from) && d <= to).reduce((s, [, v]) => s + v, 0);
   return out;
 }
+// ---------- таблица «Прирост»: каждая колонка считается от своей даты, независимо от выбранного периода ----------
+const PER = [1, 7, 30];
+function growth() {
+  const ds = days(), to = ds[ds.length - 1], first = ds[0], L = H.days[to];
+  const total = (D, i) => Object.values(D.books).reduce((s, r) => s + (r[i] || 0), 0);
+  // накопленный показатель: сейчас минус последний снимок не позже (to − n дней)
+  const cum = get => {
+    const now = get(L), known = ds.filter(d => get(H.days[d]) != null);
+    return {now, g: PER.map(n => {
+      if (now == null || known.length < 2) return null;
+      const base = known.filter(d => d <= back(to, n)).pop() || known[0];
+      return base === to ? null : {v: now - get(H.days[base]), since: base > back(to, n) ? base : null};
+    })};
+  };
+  // настоящие дневные данные; start — с какого дня они есть, now — итог
+  const day = (dd, now, start) => ({now, g: PER.map(n => ({
+    v: Object.entries(dd).reduce((s, [d, x]) => d > back(to, n) && d <= to ? s + (x || 0) : s, 0),
+    since: start && start > back(to, n - 1) ? start : null}))});
+  const book = i => cum(D => total(D, i));
+  const fig = (k, i) => {
+    const dd = {}; for (const b of Object.values(H.fig_daily || {})) for (const [d, n] of Object.entries(b[k] || {})) dd[d] = (dd[d] || 0) + n;
+    return H.fig_daily ? day(dd, total(L, i)) : book(i);
+  };
+  const S = H.site, sd = k => Object.fromEntries(Object.entries(S?.days || {}).map(([d, x]) => [d, x[k]]));
+  const site = k => { const dd = sd(k), v = Object.values(dd).filter(x => x != null);
+    return S && v.length ? day(dd, v.reduce((a, b) => a + b, 0), S.start) : {now: null, g: PER.map(() => null)}; };
+  const wd = {}; for (const dd of Object.values(H.wiki_daily || {})) for (const [d, n] of Object.entries(dd)) wd[d] = (wd[d] || 0) + n;
+  const soc = k => cum(D => D.social?.[k]), eng = (k, f) => cum(D => D.eng?.[k]?.[f]);
+  const NET = ["telegram", "bluesky", "mastodon"];
+  // просмотры постов Telegram: до появления eng берём сумму по постам из старых снимков
+  const tgViews = cum(D => D.eng?.telegram?.views ?? (D.post_views ? Object.entries(D.post_views).filter(([u]) => u.startsWith("https://t.me/")).reduce((s, [, n]) => s + (n || 0), 0) : null));
+  const react = k => cum(D => D.eng?.[k] ? D.eng[k].likes + D.eng[k].reposts : null);
+  const rows = [
+    ["Подписчики"], ["Всего подписчиков", cum(D => NET.some(k => D.social?.[k] == null) ? null : NET.reduce((s, k) => s + D.social[k], 0))],
+    ["Telegram", soc("telegram")], ["Bluesky", soc("bluesky")], ["Mastodon", soc("mastodon")],
+    ["Сайт"], ["Заходы на сайт", site("v")], ["Просмотры страниц сайта", site("p")],
+    ["Посты"], ["Telegram · просмотры постов", tgViews], ["Bluesky · лайки и репосты", react("bluesky")], ["Mastodon · лайки и репосты", react("mastodon")],
+    ["Книги на площадках"], ["Zenodo · просмотры", book(0)], ["Zenodo · скачивания", book(1)],
+    ["Figshare · просмотры", fig("views", 3)], ["Figshare · скачивания", fig("downloads", 4)],
+    ["Internet Archive · просмотры", book(2), H.archive_last_day], ["OSF · скачивания", book(7)],
+    ["Wikibooks, Wikisource, Wikidata · просмотры", day(wd, Object.values(wd).reduce((a, b) => a + b, 0))],
+    ["Open Library · читатели", book(8)], ["Цитирования (OpenAlex)", book(9)]];
+  const ru = d => d.slice(8) + "." + d.slice(5, 7);
+  const cell = x => x == null ? `<td class="num zero">—</td>` :
+    `<td class="num"><span class="${x.v > 0 ? "up" : x.v < 0 ? "dn" : "zero"}">${x.v > 0 ? "+" : x.v < 0 ? "−" : ""}${fmt(Math.abs(x.v))}</span>${x.since ? ` <small>с ${ru(x.since)}</small>` : ""}</td>`;
+  $("#grow").innerHTML = `<thead><tr><th>Показатель</th><th>Всего</th><th>Сегодня</th><th>7 дней</th><th>30 дней</th></tr></thead><tbody>` +
+    rows.map(([n, r, lag]) => !r ? `<tr class="sec"><td colspan="5">${n}</td></tr>` :
+      `<tr><td>${n}${lag ? ` <small>данные по ${ru(lag)}.${lag.slice(0, 4)}</small>` : ""}</td><td class="num"><b>${fmt(r.now)}</b></td>${r.g.map(cell).join("")}</tr>`).join("") + "</tbody>";
+  $("#gnote").textContent = `День считается по UTC, последний снимок — ${ru(to)}. «с ДД.ММ» — данных за весь период ещё нет, прирост посчитан с этой даты. «—» — сравнить пока не с чем. ` +
+    "Telegram показывает всех участников канала, включая владельца. Internet Archive обновляет просмотры с большой задержкой для всех книг площадки: ноль здесь не означает, что книги не смотрят.";
+  const st = Object.entries(L.stale || {}), names = {social: "подписчики", eng: "отклик"};
+  $("#stale").textContent = st.length ? "При последнем сборе ответили не все площадки, показано прежнее значение: " +
+    st.map(([k, n]) => { const i = (H.fields || []).indexOf(k), [a, b] = k.split("_"); return i >= 0 ? `${COLS[i]} (книг: ${n})` : `${b} (${names[a] || a})`; }).join(", ") + "." : "";
+  bars($("#fchart"), ds.filter(d => NET.every(k => H.days[d].social?.[k] != null)).map(d => { const x = H.days[d].social;
+    return [d, NET.reduce((s, k) => s + x[k], 0), `Telegram ${x.telegram}, Bluesky ${x.bluesky}, Mastodon ${x.mastodon}`]; }).slice(-90), "Данных пока нет");
+}
 function render() {
+  growth();
   const {from, to, partial} = snap(period);
   const single = period && from === to;
   const eff = (period && !single) ? from : null;
   $("#range").textContent = !period ? "Накопленные значения за всё время." :
     single ? `Пока есть только снимок за ${to}: прирост по книгам появится после следующих сборов, ниже — значения за всё время (кроме Wikimedia: там настоящие дневные данные).` :
-    `Прирост с ${from} по ${to}` + (partial ? " (данных за весь период ещё нет — считаю с первого снимка)." : ".");
+    `Прирост с ${from} по ${to}` + (partial ? " (данных за весь период ещё нет — считаю с первого снимка; Figshare и Wikimedia — за полный период, у них есть дневная история)." : ".");
   const lang = $("#lang").value, q = $("#q").value.toLowerCase();
   const rows = B.filter(b => (!lang || b.lang === lang) && (!q || b.title.toLowerCase().includes(q)))
-    .map(b => { const d = delta(b.id, eff, to); return {b, d, tot: sumOf(d, TOTAL)}; });
+    .map(b => { const d = delta(b.id, eff, to, eff && back(to, period)); return {b, d, tot: sumOf(d, TOTAL)}; });
   const sum = i => rows.reduce((s, r) => s + (r.d[i] || 0), 0);
   const soc = H.days[to].social || {}, sf = eff ? (H.days[eff].social || {}) : {};
   const sd = k => (eff && soc[k] != null && sf[k] != null) ? ` <i>${soc[k] - sf[k] >= 0 ? "+" : ""}${soc[k] - sf[k]}</i>` : "";
@@ -212,8 +290,7 @@ function render() {
   for (let i = 1; i < ds.length; i++) {
     let v = 0;
     for (const id of ids) {
-      const a = H.days[ds[i]].books[id] || [], b = H.days[ds[i - 1]].books[id] || [];
-      for (const k of TOTAL) if (a[k] != null && b[k] != null) v += Math.max(0, a[k] - b[k]);
+      v += sumOf(delta(id, ds[i - 1], ds[i]), TOTAL);
     }
     pts.push([ds[i], v]);
   }
@@ -234,20 +311,20 @@ function bars(el, show, empty) {
     el.insertAdjacentHTML("afterbegin", `<svg viewBox="0 0 600 200"><text x="300" y="100" text-anchor="middle" fill="var(--muted)" font-size="14">${empty}</text></svg>`);
     return;
   }
-  const W = 900, Hh = 200, pad = 40, max = Math.max(1, ...show.map(p => p[1])), bw = (W - pad) / show.length;
+  const W = el.clientWidth || 900, Hh = 200, pad = 40, max = 2 * Math.ceil(Math.max(1, ...show.map(p => p[1])) / 2), bw = (W - pad) / show.length;
   let s = `<svg viewBox="0 0 ${W} ${Hh + 22}" preserveAspectRatio="none">`;
   [0, .5, 1].forEach(f => { const y = Hh - f * (Hh - 10);
-    s += `<line x1="${pad}" x2="${W}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${pad - 6}" y="${y + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${Math.round(max * f)}</text>`; });
-  const step = Math.ceil(show.length / 10);
+    s += `<line x1="${pad}" x2="${W}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${pad - 6}" y="${y + 4}" text-anchor="end" font-size="11" fill="var(--muted)">${max * f}</text>`; });
+  const step = Math.ceil(show.length / Math.max(3, Math.min(10, W / 60)));
   show.forEach(([d, v], i) => {
-    const h = v / max * (Hh - 10), x = pad + i * bw + 1;
-    s += `<rect x="${x}" y="${Hh - h}" width="${Math.max(1, bw - 2)}" height="${h}" rx="${bw > 8 ? 3 : 1}" fill="var(--bar)"/><rect data-i="${i}" x="${pad + i * bw}" y="0" width="${bw}" height="${Hh}" fill="transparent"/>`;
-    if (i % step === 0) s += `<text x="${x + bw / 2}" y="${Hh + 16}" text-anchor="middle" font-size="11" fill="var(--muted)">${d.slice(5)}</text>`;
+    const h = Math.max(0, v) / max * (Hh - 10), w = Math.min(48, Math.max(1, bw - 2)), x = pad + i * bw + (bw - w) / 2;
+    s += `<rect x="${x}" y="${Hh - h}" width="${w}" height="${h}" rx="${bw > 8 ? 3 : 1}" fill="var(--bar)"/><rect data-i="${i}" x="${pad + i * bw}" y="0" width="${bw}" height="${Hh}" fill="transparent"/>`;
+    if (i % step === 0) s += `<text x="${x + w / 2}" y="${Hh + 16}" text-anchor="middle" font-size="11" fill="var(--muted)">${d.slice(5)}</text>`;
   });
   el.insertAdjacentHTML("afterbegin", s + "</svg>");
   const svg = el.querySelector("svg");
   svg.onmousemove = e => { const i = e.target.dataset?.i; if (i == null) { tip.style.display = "none"; return; }
-    tip.textContent = `${show[i][0]}: ${fmt(show[i][1])}`; tip.style.display = "block";
+    tip.textContent = `${show[i][0]}: ${fmt(show[i][1])}` + (show[i][2] ? ` (${show[i][2]})` : ""); tip.style.display = "block";
     const r = el.getBoundingClientRect(); tip.style.left = Math.min(e.clientX - r.left + 10, r.width - 120) + "px"; tip.style.top = (e.clientY - r.top - 32) + "px"; };
   svg.onmouseleave = () => tip.style.display = "none";
 }
@@ -257,16 +334,26 @@ function posts() {
     return `<div class="post"><div class="src">${p.src}<br>${esc((p.date || "").slice(0, 10))}</div><div class="t"><a href="${esc(p.url)}" target="_blank">${esc((p.text || "").split("\n")[0].slice(0, 140) || "(без текста)")}</a></div><div class="m">${m}</div></div>`;
   }).join("") || "Нет данных";
 }
+const SRC = {direct: "Прямой заход или приложение", telegram: "Telegram", bluesky: "Bluesky", mastodon: "Mastodon", google: "Google", search: "Другие поисковики",
+  zenodo: "Zenodo", archive: "Internet Archive", wiki: "Wikimedia", github: "GitHub", other: "Другие сайты"};
 function visits() {
-  const v = H.days[snap(0).to].visits;
-  $("#visits").innerHTML = v ? `<div class="tiles" style="margin:0">${[["Сегодня", v.today], ["7 дней", v.week], ["30 дней", v.month], ["Всего", v.total]]
-      .map(([n, x]) => `<div class="tile"><b>${fmt(x)}</b><span>${n} · посетители</span></div>`).join("")}</div>` +
-      (v.pages ? `<table style="margin-top:12px"><tr><th>Страница (30 дней)</th><th>Посещения</th></tr>${v.pages.map(p => `<tr><td>${esc(p[0])}</td><td class="num">${fmt(p[1])}</td></tr>`).join("")}</table>` : "")
-    : `<div class="note">Счётчик посетителей ещё не подключён: GitHub Pages сам посещения не считает. Нужен бесплатный счётчик GoatCounter (без cookies) — после регистрации он подключится и данные появятся здесь.</div>`;
+  const S = H.site, el = $("#visits");
+  if (!S || !Object.values(S.days).some(x => x.v != null)) { el.innerHTML = `<div class="note">Счётчик сайта ещё не передал данных.</div>`; return; }
+  const to = snap(0).to, ds = Object.keys(S.days).sort().filter(d => !period || d > back(to, period));
+  const sum = k => ds.reduce((s, d) => s + (S.days[d][k] || 0), 0), src = {};
+  for (const d of ds) for (const [k, n] of Object.entries(S.days[d].src || {})) src[k] = (src[k] || 0) + n;
+  const tbl = (h, rows, f) => `<table><tr><th>${h}</th><th>Число</th></tr>${rows.map(([k, n]) => `<tr><td>${esc(f(k))}</td><td class="num">${fmt(n)}</td></tr>`).join("") || `<tr><td class="zero">пока нет</td><td></td></tr>`}</table>`;
+  const by = o => Object.entries(o).sort((x, y) => y[1] - x[1]).slice(0, 25);
+  el.innerHTML = `<div class="tiles" style="margin:0 0 12px"><div class="tile"><b>${fmt(sum("v"))}</b><span>Заходы за период</span></div><div class="tile"><b>${fmt(sum("p"))}</b><span>Просмотры страниц за период</span></div></div>` +
+    `<div class="ch"><div class="tip"></div></div><div class="two">${tbl("Откуда пришли", by(src), k => SRC[k] || k)}${tbl("Страницы (за всё время)", by(S.pages || {}), k => k)}</div>` +
+    `<div class="note">Считается с ${S.start.split("-").reverse().join(".")}; более ранних заходов узнать нельзя. Заход — это приход на сайт извне, а не отдельный человек: один человек может зайти несколько раз. Роботы и устройства, с которых входили в эту панель, не считаются; посетители с блокировщиком рекламы могут не попасть в счёт.</div>` +
+    (S.error ? `<div class="warn">При последнем сборе счётчик не ответил, показаны прежние числа.</div>` : "");
+  bars(el.querySelector(".ch"), ds.map(d => [d, S.days[d].v || 0, `просмотров страниц: ${S.days[d].p || 0}`]), "Заходов пока нет");
 }
 document.querySelectorAll("#period button").forEach(b => b.onclick = () => {
   document.querySelectorAll("#period button").forEach(x => x.classList.remove("on"));
   b.classList.add("on"); period = +b.dataset.d; render(); });
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => H && render(), 200); });
 $("#lang").onchange = render; $("#q").oninput = render;
 resume().then(h => h && start(h)).catch(() => {});
 </script>

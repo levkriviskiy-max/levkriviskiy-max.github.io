@@ -3,7 +3,9 @@
 
 Только реальные данные из публичных API площадок (без оценок и заглушек):
   Zenodo, Internet Archive, Figshare, OSF, Open Library, OpenAlex, Wikimedia, Bluesky, Mastodon, Telegram,
-  посетители сайта — GoatCounter (если подключён).
+  посетители сайта — счётчик assets/count.js (Abacus: только числа, без cookies и личных данных);
+  GoatCounter — дополнительно, если подключён.
+Если площадка временно не ответила, берётся последнее известное значение, а поле помечается в days[..]["stale"].
 
 История статистики хранится ЗАШИФРОВАННОЙ в data/stats/vault.json (AES-256-GCM):
   ключ данных K меняется при каждом запуске; K завёрнут мастер-ключом (секрет STATS_MASTER_KEY)
@@ -20,6 +22,7 @@ import os
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote
 
@@ -35,6 +38,9 @@ FIELDS = ["zenodo_views", "zenodo_downloads", "archive_views", "figshare_views",
           "zenodo_unique_views", "zenodo_unique_downloads", "osf_downloads", "openlibrary_readers", "citations"]
 ITER = 600_000
 WIKI_START = "20260801"
+FIG_START = "2026-09-01"           # раньше публикаций на Figshare нет
+ABACUS, SITE_NS, SITE_START = "https://abacus.jasoncameron.dev", "levkriviskiy-max.github.io", "2026-12-31"
+SITE_SRC = ["direct", "telegram", "bluesky", "mastodon", "google", "search", "zenodo", "archive", "wiki", "github", "other"]
 S = requests.Session()
 S.headers["User-Agent"] = "krivitsky-site-stats/1.1 (+https://levkriviskiy-max.github.io)"
 
@@ -132,27 +138,55 @@ def osf_name(book_id):
 
 def book_stats(bs, src):
     out = {b["id"]: [None] * len(FIELDS) for b in bs}
-    dois = {}
+    dois, zen, fig = {}, {}, {}
     for b in bs:
         row = out[b["id"]]
         if m := re.search(r"10\.5281/zenodo\.(\d+)$", b["links"].get("zenodo", "")):
             dois[m.group(0).lower()] = b["id"]
-            try:
-                rec = get(f"https://zenodo.org/api/records/{m.group(1)}").json()
-                st = rec.get("stats", {})
-                if rec.get("conceptdoi"):            # OpenAlex индексирует обычно общий (concept) DOI
-                    dois[rec["conceptdoi"].lower()] = b["id"]
-                row[0], row[1] = st.get("views"), st.get("downloads")
-                row[5], row[6] = st.get("unique_views"), st.get("unique_downloads")
-            except Exception as e:
-                print("zenodo", b["id"], e)
-            time.sleep(1.1)
+            zen[m.group(1)] = b["id"]
         if m := re.search(r"figshare\.com/articles/.*/(\d+)", b["links"].get("figshare", "")):
+            fig[m.group(1)] = b["id"]
+    # Zenodo: пачками по 25 (меньше запросов — нет отказов по лимиту), пропущенные — поштучно
+    def put(rec):
+        bid, st = zen[str(rec["id"])], rec.get("stats", {})
+        if rec.get("conceptdoi"):                    # OpenAlex индексирует обычно общий (concept) DOI
+            dois[rec["conceptdoi"].lower()] = bid
+        for i, k in ((0, "views"), (1, "downloads"), (5, "unique_views"), (6, "unique_downloads")):
+            out[bid][i] = st.get(k)
+    ids, seen = list(zen), set()
+    for i in range(0, len(ids), 25):
+        try:
+            for rec in get("https://zenodo.org/api/records", params={"size": 25, "all_versions": "true",
+                           "q": "recid:(" + " OR ".join(ids[i:i + 25]) + ")"}).json()["hits"]["hits"]:
+                if str(rec["id"]) in zen:
+                    put(rec)
+                    seen.add(str(rec["id"]))
+        except Exception as e:
+            print("zenodo batch", e)
+        time.sleep(2)
+    for rid in [r for r in ids if r not in seen]:
+        try:
+            put(get(f"https://zenodo.org/api/records/{rid}").json())
+        except Exception as e:
+            print("zenodo", zen[rid], e)
+        time.sleep(1.1)
+    # Figshare: итог и настоящая разбивка по дням
+    def one(aid):
+        r, end = {}, dt.datetime.now(dt.timezone.utc).date().isoformat()
+        for k in ("views", "downloads"):
             try:
-                row[3] = get(f"https://stats.figshare.com/total/views/article/{m.group(1)}").json()["totals"]
-                row[4] = get(f"https://stats.figshare.com/total/downloads/article/{m.group(1)}").json()["totals"]
+                r[k] = get(f"https://stats.figshare.com/total/{k}/article/{aid}").json()["totals"]
+                tl = get(f"https://stats.figshare.com/timeline/day/{k}/article/{aid}",
+                         params={"start_date": FIG_START, "end_date": end}).json().get("timeline") or {}
+                r[k + "_d"] = {d: n for d, n in tl.items() if n}
             except Exception as e:
-                print("figshare", b["id"], e)
+                print("figshare", fig[aid], k, e)
+        return aid, r
+    fig_daily = {}
+    with ThreadPoolExecutor(5) as pool:
+        for aid, r in pool.map(one, fig):
+            out[fig[aid]][3], out[fig[aid]][4] = r.get("views"), r.get("downloads")
+            fig_daily[fig[aid]] = {k: r[k + "_d"] for k in ("views", "downloads") if k + "_d" in r}
     # Internet Archive
     ia = {b["links"]["archive"].rsplit("/", 1)[1]: b["id"] for b in bs if b["links"].get("archive")}
     ids = list(ia)
@@ -202,7 +236,17 @@ def book_stats(bs, src):
                     out[dois[d]][9] = w.get("cited_by_count")
         except Exception as e:
             print("openalex", e)
-    return out
+    return out, fig_daily
+
+
+def archive_last_day(bs):
+    """По какую дату Internet Archive посчитал просмотры (площадка обновляет их с большой задержкой)."""
+    ident = next((b["links"]["archive"].rsplit("/", 1)[1] for b in bs if b["links"].get("archive")), None)
+    try:
+        return get(f"https://be-api.us.archive.org/views/v1/long/{ident}").json()["days"][-1]
+    except Exception as e:
+        print("archive last day", e)
+        return None
 
 
 def wiki_daily(src):
@@ -280,6 +324,113 @@ def posts_and_social():
     return posts, social
 
 
+def engagement():
+    """Отклик по ВСЕМ постам аккаунтов: лайки, репосты, ответы, просмотры."""
+    res = {}
+    try:
+        t, cur = {"posts": 0, "likes": 0, "reposts": 0, "replies": 0}, None
+        for _ in range(30):
+            j = get("https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed", params={
+                "actor": BSKY, "limit": 100, "filter": "posts_with_replies", **({"cursor": cur} if cur else {})}).json()
+            for it in j["feed"]:
+                po = it["post"]
+                if po["author"]["handle"] != BSKY or "reason" in it and "Repost" in it["reason"].get("$type", ""):
+                    continue
+                t["posts"] += 1
+                t["likes"] += po.get("likeCount", 0)
+                t["reposts"] += po.get("repostCount", 0) + po.get("quoteCount", 0)
+                t["replies"] += po.get("replyCount", 0)
+            if not (cur := j.get("cursor")):
+                break
+        res["bluesky"] = t
+    except Exception as e:
+        print("bluesky engagement", e)
+    try:
+        t, mx = {"posts": 0, "likes": 0, "reposts": 0, "replies": 0}, None
+        for _ in range(60):
+            page = get(f"{MASTO_SERVER}/api/v1/accounts/{MASTO_ID}/statuses",
+                       params={"limit": 40, "exclude_reblogs": "true", **({"max_id": mx} if mx else {})}).json()
+            if not page:
+                break
+            for st in page:
+                t["posts"] += 1
+                t["likes"] += st.get("favourites_count", 0)
+                t["reposts"] += st.get("reblogs_count", 0)
+                t["replies"] += st.get("replies_count", 0)
+            mx = page[-1]["id"]
+        res["mastodon"] = t
+    except Exception as e:
+        print("mastodon engagement", e)
+    try:
+        views, before = {}, None
+        for _ in range(60):
+            page = get(f"https://t.me/s/{TG}", params={"before": before} if before else None).text
+            got = {}
+            for blk in page.split('class="tgme_widget_message_wrap')[1:]:
+                pid = re.search(r'data-post="[^"]+/(\d+)"', blk)
+                v = re.search(r'tgme_widget_message_views">([^<]+)', blk)
+                if pid and v:
+                    got[int(pid.group(1))] = parse_num(v.group(1))
+            if not set(got) - set(views):
+                break
+            views.update(got)
+            before = min(got)
+            if before <= 1:
+                break
+        if views:
+            res["telegram"] = {"posts": len(views), "views": sum(views.values())}
+    except Exception as e:
+        print("telegram engagement", e)
+    return res
+
+
+def page_key(path):
+    """Ключ страницы — тот же алгоритм, что в assets/count.js."""
+    return "pg-" + (re.sub(r"^/|/$|index\.html$", "", path).strip("/").replace("/", ".") or "home")[:58]
+
+
+def site_counter(old):
+    """Заходы и просмотры страниц сайта. Ключ счётчика содержит дату (UTC), поэтому дневные числа точные."""
+    def val(key):
+        for i in range(4):
+            time.sleep(0.4)                          # лимит Abacus: 3 запроса в секунду
+            try:
+                r = S.get(f"{ABACUS}/get/{SITE_NS}/{key}", timeout=20)
+                if r.status_code == 404:             # ещё ни одного события
+                    return 0
+                if r.status_code == 200:
+                    return r.json()["value"]
+            except (requests.RequestException, ValueError, KeyError):
+                pass
+            time.sleep(5 * (i + 1))
+        return None
+    site = old or {"start": SITE_START, "days": {}, "pages": {}}
+    if val("probe") is None:
+        print("site counter: Abacus недоступен, оставляю прежние значения")
+        site["error"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
+        return site
+    site.pop("error", None)
+    today = dt.datetime.now(dt.timezone.utc).date()
+    for back in range(3):                            # вчера и позавчера дочитываем: день уже закончился
+        d = (today - dt.timedelta(days=back)).isoformat()
+        if d < SITE_START:
+            continue
+        day = site["days"].setdefault(d, {"v": None, "p": None, "src": {}})
+        for k in ("v", "p"):
+            if (n := val(f"{k}-{d}")) is not None:
+                day[k] = n
+        for src in SITE_SRC if day["v"] else []:
+            if n := val(f"s-{src}-{d}"):
+                day["src"][src] = n
+    for f in sorted(ROOT.rglob("index.html")):
+        path = "/" + f.relative_to(ROOT).as_posix().removesuffix("index.html")
+        if path.startswith(("/admin", "/.")):
+            continue
+        if n := val(page_key(path)):
+            site["pages"][path] = n
+    return site
+
+
 def parse_num(s):
     s = s.strip().replace(",", ".").upper()
     mult = 1000 if s.endswith("K") else 1_000_000 if s.endswith("M") else 1
@@ -316,7 +467,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     hist, uid_salt = load_history(master)
     bs, src = books(), sources()
-    stats = book_stats(bs, src)
+    stats, fig_daily = book_stats(bs, src)
     posts, social = posts_and_social()
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date().isoformat()
@@ -325,12 +476,32 @@ def main():
         for d in hist["days"].values():
             d["books"] = {k: [dict(zip(old_fields, v)).get(f) for f in FIELDS] for k, v in d["books"].items()}
     hist["fields"] = FIELDS
-    hist["days"][today] = {"books": stats, "social": social,
+    # площадка не ответила — последнее известное значение вместо дыры, с пометкой
+    prev = next((hist["days"][d] for d in sorted(hist["days"], reverse=True)), {})
+    stale, eng = {}, engagement()
+    for bid, row in stats.items():
+        for i, v in enumerate((prev.get("books") or {}).get(bid) or []):
+            if row[i] is None and v is not None:
+                row[i] = v
+                stale[FIELDS[i]] = stale.get(FIELDS[i], 0) + 1
+    for name, cur, was in (("social", social, prev.get("social") or {}), ("eng", eng, prev.get("eng") or {})):
+        for k in ("telegram", "bluesky", "mastodon"):
+            if cur.get(k) is None and was.get(k) is not None:
+                cur[k] = was[k]
+                stale[f"{name}_{k}"] = 1
+    hist["days"][today] = {"books": stats, "social": social, "eng": eng, "stale": stale,
                            "post_views": {p["url"]: p.get("views") if p["src"] == "telegram" else p.get("likes")
                                           for p in posts}}
     if v := visits():
         hist["days"][today]["visits"] = v
-    hist["wiki_daily"] = wiki_daily(src)
+    wiki = wiki_daily(src)                           # при сбое не теряем уже полученные дни
+    for site, dd in (hist.get("wiki_daily") or {}).items():
+        wiki[site] = {**dd, **wiki.get(site, {})}
+    hist["wiki_daily"] = wiki
+    old = hist.get("fig_daily") or {}
+    hist["fig_daily"] = {bid: {**old.get(bid, {}), **fd} for bid, fd in fig_daily.items()}
+    hist["archive_last_day"] = archive_last_day(bs) or hist.get("archive_last_day")
+    hist["site"] = site_counter(hist.get("site"))
     hist["updated"] = now.isoformat(timespec="minutes")
     save_history(hist, master, users, uid_salt)
     (ROOT / "data" / "posts.json").write_text(json.dumps({"updated": hist["updated"], "posts": posts},
@@ -338,6 +509,8 @@ def main():
     filled = {f: sum(1 for r in stats.values() if r[i] is not None) for i, f in enumerate(FIELDS)}
     print(f"books {len(stats)}, posts {len(posts)}, social {social}, users {len(users)}")
     print("заполнено по полям:", filled)
+    print("взято прежнее значение:", stale or "нет", "| отклик:", eng, "| archive по", hist["archive_last_day"])
+    print("сайт:", hist["site"]["days"], "страниц:", len(hist["site"]["pages"]))
     print("wikimedia:", {k: sum(v.values()) for k, v in hist["wiki_daily"].items()})
 
 
